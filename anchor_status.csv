@@ -1,0 +1,63 @@
+ANCHOR_ID,ANCHOR_NAME,ANCHOR_LOCATION,PUBLIC_IP,LATITUDE,LONGITUDE,SERIAL_ID,STATUS,DETAIL,CHECKED_AT
+53,IN-33,Pimpri-Chinchwad,203.129.227.106,18.5903784,73.732899,277.0,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+55,IN-18,Gothapatna,164.164.122.70,20.2929103339851,85.7424115705522,212.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+56,IN-13,Siliguri,203.193.176.252,26.7231395,88.3960956999999,215.0,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+57,IN-31,Coimbatore,203.129.254.20,11.0777910545533,76.9898790945121,276.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+59,IN-10,Kolkata,203.193.130.7,22.5775814,88.431404,159.0,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+63,IN-3,Dumka,49.37.26.161,24.2685420577461,87.2486569199145,42.0,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+66,IN-15,Kharagpur,14.141.111.178,nan,nan,nan,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+67,IN-19,Ranchi,203.193.191.83,23.3550692,85.3595417,213.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+68,IN-23,Hyderabad,196.12.37.86,17.4431313,78.4069086,246.0,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+74,IN-38,Thiruparankundram,14.141.20.78,9.8824600386768,78.0804665189796,253.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+75,IN-36,Tiruchirappalli,203.129.195.70,10.7625558,78.807283,251.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+76,IN-26,Kolkata,203.193.130.70,22.574634545696,88.438683458683,534.0,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+80,IN-24,Pathara,203.129.198.2,19.3238094,84.8575125999999,248.0,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+81,IN-11,Durgapur,125.18.28.102,23.5182222999999,87.3458512,214.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+83,IN-28,Chennai,203.129.222.147,13.0826802,80.2707184,255.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+84,IN-12,Haldia,125.18.52.34,22.0619697,88.0810686,219.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+86,IN-39,Puducherry,203.193.135.7,11.9415915,79.8083133,256.0,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+88,IN-17,Patna,203.193.172.13,25.6173144,85.1407653999999,203.0,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+93,IN-40,Gandhinagar,203.129.213.254,23.1644923,72.6801304999999,262.0,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+96,IN-2,Dumka,49.37.26.161,24.2685420577461,87.2486569199145,32.0,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+97,IN-41,Surat,136.232.113.218,21.1221162999999,72.8435971,266.0,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+101,IN-53,Visakhapatnam,203.193.149.226,17.6868159,83.2184815,290.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+103,IN-44,Prayagraj,61.246.138.74,25.4918881,81.8675095999999,288.0,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+104,IN-54,Shillong,115.247.230.206,25.590549,91.8878483,298.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+107,IN-45,Indore,203.100.68.2,22.7524151,75.8650773,289.0,UP,"is_alive=True, avg_packet_loss=0.33",2026-06-30T13:27:31.573531
+108,IN-46,Hanamkonda,203.193.129.1,18.0032019,79.5523312,286.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+109,IN-47,Lucknow,203.190.147.47,26.8466937,80.9461659999999,297.0,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+113,IN-57,Kutabandh,182.72.222.126,24.5304128200578,86.6245043705522,305.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+121,IN-62,Bhopal,103.60.156.2,23.3023228,77.3667981,303.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+128,IN-60,Kolkata,164.164.119.27,22.5775814,88.431404,192.0,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+141,IN-67,Imphal,117.209.120.191,24.8420384,93.9409458,312.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+144,IN-68,Thizama,121.241.215.142,25.7244125,94.1086406,310.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+308,IN-V2-56,Jaipur,47.247.180.98,26.9109794224572,75.7915195190795,625.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+311,IN-V2-27,Jaipur,47.247.180.98,26.9135433544682,75.7886012756713,636.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+328,IN-V2-28,Jaipur,47.247.180.98,26.9123187971909,75.7793315613159,638.0,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+344,IN-V2-182,Vanasthalipuram,103.152.184.135,17.317246,78.5724729,495.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+399,IN-V2-124,Guwahati,49.37.108.165,26.1298278,91.6184414999999,675.0,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+611,IN-V2-180,Kolkata,49.37.33.157,nan,nan,nan,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+612,IN-V2-29,Noida,182.69.177.130,nan,nan,nan,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+633,IN-V2-219,Kolkata,103.230.103.13,22.6108745,88.4440225,621.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+642,IN-V2-162,Thiruvananthapuram,103.214.233.56,nan,nan,nan,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+647,IN-V2-170,Govindpur,182.72.189.226,20.4513513356511,85.7980916068847,418.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+732,IN-V2-178,Pune,nan,18.6094908,73.9174847,676.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+737,IN-V2-52,Jaipur,47.247.180.98,nan,nan,nan,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+812,IN-V2-60,Jaipur,47.247.180.98,26.9126632052679,75.7937940323242,635.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+816,IN-V2-49,Jaipur,47.247.180.98,26.9124336,75.7872709,677.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+846,IN-V2-232,Bengaluru,14.139.128.233,13.0169513,77.5670914,663.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+847,IN-V2-101,Pimpri-Chinchwad,43.241.24.75,18.5830226583125,73.736763026123,433.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+849,IN-V2-18,Jaipur,47.247.180.98,nan,nan,nan,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+869,IN-V2-51,Greater Noida,122.161.66.141,28.4743879,77.5039903999999,587.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+900,IN-V2-19,Jaipur,47.247.180.98,nan,nan,nan,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+907,IN-V2-227,Kolkata,103.154.234.106,22.5735314,88.4331189,417.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+937,IN-V2-228,Chandigarh,112.196.95.66,30.7333148,76.7794179,651.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+942,IN-V2-226,Guwahati,117.232.135.13,26.2027435,91.7003706,671.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+955,IN-V2-198,Bengaluru,223.185.130.72,13.0213680355557,77.7594387089844,459.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+964,IN-V2-15,Jaipur,47.247.180.98,nan,nan,nan,DOWN,No result after 4 attempts (Series key is not present in your data set.),2026-06-30T13:27:31.573531
+966,IN-V2-57,Noida,122.161.77.221,nan,nan,nan,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+990,IN-V2-208,Chennai,103.162.8.206,13.0569467,80.242469,601.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+991,IN-V2-32,Jaipur,47.247.180.98,26.9166429556997,75.7863696777709,626.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+993,IN-V2-37,Jaipur,47.247.180.98,26.9114769063563,75.7901462280639,637.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+1000,IN-V2-43,Jaipur,47.247.180.98,26.9124336,75.7886441910156,639.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531
+1006,IN-V2-236,Kolkata,14.194.176.201,22.5727783,88.4374832,628.0,UP,"is_alive=True, avg_packet_loss=0.0",2026-06-30T13:27:31.573531

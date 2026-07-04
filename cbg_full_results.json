@@ -1,0 +1,6191 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-07-03T11:02:18.334914+00:00",
+    "source_xlsx": "up_anchors.xlsx",
+    "rtt_results_file": "anchor_rtt_results.csv",
+    "num_anchors_used": 31,
+    "num_anchors_dropped_missing_coords": 5,
+    "dropped_anchor_ids": [
+      66,
+      612,
+      642,
+      849,
+      966
+    ],
+    "rtt_matrix_coverage_pct": 77.20430107526882,
+    "baseline_slope_ms_per_km": 0.01,
+    "inflation_factors": [
+      1.0,
+      1.05,
+      1.1,
+      1.25,
+      1.5,
+      2.0,
+      3.0
+    ],
+    "projection": "local equirectangular, centered on dataset mean latitude",
+    "algorithm_reference": [
+      "Gueye et al., 'Constraint-Based Geolocation of Internet Hosts', IEEE/ACM ToN 14(6), 2006.",
+      "Menon, 'Triangulation Using RTT: A Constraint-Based Geolocation Redux', SIGCOMM'18 replication (https://github.com/menonsamir/CBG-replication)."
+    ]
+  },
+  "summary": {
+    "num_targets_total": 31,
+    "num_targets_located": 30,
+    "status_breakdown": {
+      "dominated_circle_inflated": 6,
+      "ok": 18,
+      "fallback_centroid": 2,
+      "ok_inflated": 2,
+      "insufficient_landmarks": 1,
+      "dominated_circle": 2
+    },
+    "error_km_mean": 502.3658733244389,
+    "error_km_median": 380.14387346750254,
+    "error_km_p25": 234.97768178888413,
+    "error_km_p80": 615.0428583542015,
+    "error_km_p90": 944.4182194891597,
+    "error_km_min": 0.4558682394837779,
+    "error_km_max": 2210.7005641377123,
+    "confidence_area_km2_mean": 880378.8342262132,
+    "confidence_area_km2_median": 379372.6649774846
+  },
+  "results": [
+    {
+      "anchor_id": 55,
+      "location": "Gothapatna",
+      "true_lat": 20.2929103339851,
+      "true_lon": 85.7424115705522,
+      "status": "dominated_circle_inflated",
+      "inflation_factor": 1.05,
+      "confidence_area_km2": 431298.48874630727,
+      "num_landmarks_used": 29,
+      "est_lat": 22.572778300000003,
+      "est_lon": 88.4374832,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 47.852000000000004,
+          "distance_constraint_km": 2469.9396997330214
+        },
+        {
+          "landmark_anchor_id": 67,
+          "m": 0.024487949518571573,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 25.442,
+          "distance_constraint_km": 1038.9599987007846
+        },
+        {
+          "landmark_anchor_id": 74,
+          "m": 0.024428298809338517,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 220.292,
+          "distance_constraint_km": 9017.901808036922
+        },
+        {
+          "landmark_anchor_id": 75,
+          "m": 0.01751047938462164,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 49.825,
+          "distance_constraint_km": 2845.4389457639973
+        },
+        {
+          "landmark_anchor_id": 81,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 11,
+          "rtt_to_target_ms": 51.841,
+          "distance_constraint_km": 5184.1
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 46.72,
+          "distance_constraint_km": 2131.5020362075998
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 45.235,
+          "distance_constraint_km": 1591.6192585096126
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 43.659,
+          "distance_constraint_km": 2038.6486858862618
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 36.131,
+          "distance_constraint_km": 1230.0039832800544
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.024853478108950246,
+          "b": 6.09254466778571,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 61.29600000000001,
+          "distance_constraint_km": 2221.1561331665043
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 43.2575,
+          "distance_constraint_km": 1724.2384446197868
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 94.888,
+          "distance_constraint_km": 6837.736936457534
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 51.9735,
+          "distance_constraint_km": 5197.35
+        },
+        {
+          "landmark_anchor_id": 141,
+          "m": 0.01,
+          "b": 8.241854197572533,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 63.814,
+          "distance_constraint_km": 5557.214580242747
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 36.278999999999996,
+          "distance_constraint_km": 1062.9653960739752
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 58.803,
+          "distance_constraint_km": 2072.403524106339
+        },
+        {
+          "landmark_anchor_id": 344,
+          "m": 0.02208872537953746,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 45.869,
+          "distance_constraint_km": 2076.579757856562
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 106.413,
+          "distance_constraint_km": 10641.3
+        },
+        {
+          "landmark_anchor_id": 647,
+          "m": 0.01,
+          "b": 11.622654549119503,
+          "n_calibration_pairs": 16,
+          "rtt_to_target_ms": 37.652,
+          "distance_constraint_km": 2602.9345450880496
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 55.1655,
+          "distance_constraint_km": 1972.0559122198458
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 63.988,
+          "distance_constraint_km": 2259.308399032967
+        },
+        {
+          "landmark_anchor_id": 847,
+          "m": 0.024505819129011733,
+          "b": 4.944293542750664,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 51.442,
+          "distance_constraint_km": 1897.4149042911217
+        },
+        {
+          "landmark_anchor_id": 869,
+          "m": 0.014838127258048684,
+          "b": 11.843742991793238,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 39.554,
+          "distance_constraint_km": 1867.5036631173125
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 11.2465,
+          "distance_constraint_km": 427.506256042826
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 65.358,
+          "distance_constraint_km": 2467.166587635147
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 56.944,
+          "distance_constraint_km": 2294.7676063318763
+        },
+        {
+          "landmark_anchor_id": 955,
+          "m": 0.017234711901970668,
+          "b": 0.0,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 52.843,
+          "distance_constraint_km": 3066.0796827104364
+        },
+        {
+          "landmark_anchor_id": 990,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 73.887,
+          "distance_constraint_km": 7388.7
+        },
+        {
+          "landmark_anchor_id": 1006,
+          "m": 0.024609683189623588,
+          "b": 3.7567812270500927,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 12.441,
+          "distance_constraint_km": 352.8781214303286
+        }
+      ],
+      "error_km": 376.9167837638679
+    },
+    {
+      "anchor_id": 57,
+      "location": "Coimbatore",
+      "true_lat": 11.0777910545533,
+      "true_lon": 76.9898790945121,
+      "status": "ok",
+      "inflation_factor": 1.0,
+      "confidence_area_km2": 1606448.8851118153,
+      "num_landmarks_used": 28,
+      "est_lat": 18.863626787247945,
+      "est_lon": 79.23608905041088,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 47.852000000000004,
+          "distance_constraint_km": 1602.5346007814233
+        },
+        {
+          "landmark_anchor_id": 67,
+          "m": 0.011319290108239255,
+          "b": 10.745805256883555,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 56.444,
+          "distance_constraint_km": 4037.1961762737183
+        },
+        {
+          "landmark_anchor_id": 74,
+          "m": 0.024428298809338517,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 48.892,
+          "distance_constraint_km": 2001.4492364613386
+        },
+        {
+          "landmark_anchor_id": 75,
+          "m": 0.01751047938462164,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 35.85,
+          "distance_constraint_km": 2047.3454331287364
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 36.159,
+          "distance_constraint_km": 1487.1372549504601
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 59.342,
+          "distance_constraint_km": 2297.5543982344407
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 31.424,
+          "distance_constraint_km": 1467.3376922350465
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 65.95,
+          "distance_constraint_km": 2840.4735403541836
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.024853478108950246,
+          "b": 6.09254466778571,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 47.605000000000004,
+          "distance_constraint_km": 1670.2875609697787
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 32.064,
+          "distance_constraint_km": 1073.133878939318
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 72.12,
+          "distance_constraint_km": 4560.936936457534
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 44.144999999999996,
+          "distance_constraint_km": 4414.499999999999
+        },
+        {
+          "landmark_anchor_id": 141,
+          "m": 0.01,
+          "b": 8.241854197572533,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 72.045,
+          "distance_constraint_km": 6380.314580242746
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 77.1045,
+          "distance_constraint_km": 2845.09419754557
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 68.166,
+          "distance_constraint_km": 2405.688570162333
+        },
+        {
+          "landmark_anchor_id": 344,
+          "m": 0.02208872537953746,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 48.724,
+          "distance_constraint_km": 2205.8312176372524
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 40.0285,
+          "distance_constraint_km": 4002.85
+        },
+        {
+          "landmark_anchor_id": 647,
+          "m": 0.01,
+          "b": 11.622654549119503,
+          "n_calibration_pairs": 16,
+          "rtt_to_target_ms": 64.203,
+          "distance_constraint_km": 5258.0345450880495
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 60.3615,
+          "distance_constraint_km": 2159.78649536957
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 46.352999999999994,
+          "distance_constraint_km": 1623.4184768961843
+        },
+        {
+          "landmark_anchor_id": 847,
+          "m": 0.024505819129011733,
+          "b": 4.944293542750664,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 37.875,
+          "distance_constraint_km": 1343.7912964216578
+        },
+        {
+          "landmark_anchor_id": 869,
+          "m": 0.014838127258048684,
+          "b": 11.843742991793238,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 77.029,
+          "distance_constraint_km": 4393.091922893986
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022949683814487816,
+          "b": 1.4853024894959215,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 41.754,
+          "distance_constraint_km": 1754.6515165966255
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022724381158261794,
+          "b": 9.787287844776914,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 59.025000000000006,
+          "distance_constraint_km": 2166.735006436995
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 63.096000000000004,
+          "distance_constraint_km": 2565.2660260850857
+        },
+        {
+          "landmark_anchor_id": 955,
+          "m": 0.017234711901970668,
+          "b": 0.0,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 80.678,
+          "distance_constraint_km": 4681.134239950657
+        },
+        {
+          "landmark_anchor_id": 990,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 54.313,
+          "distance_constraint_km": 5431.3
+        },
+        {
+          "landmark_anchor_id": 1006,
+          "m": 0.025388726255505322,
+          "b": 2.871562955913671,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 56.33,
+          "distance_constraint_km": 2105.5974414035177
+        }
+      ],
+      "error_km": 898.6816290291706
+    },
+    {
+      "anchor_id": 67,
+      "location": "Ranchi",
+      "true_lat": 23.3550692,
+      "true_lon": 85.3595417,
+      "status": "ok",
+      "inflation_factor": 1.0,
+      "confidence_area_km2": 618047.9746345226,
+      "num_landmarks_used": 18,
+      "est_lat": 22.786924740126395,
+      "est_lon": 88.18336862297463,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 25.442,
+          "distance_constraint_km": 852.0372254677122
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 56.444,
+          "distance_constraint_km": 3241.4785626075954
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 51.84,
+          "distance_constraint_km": 2443.891741731372
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 29.711,
+          "distance_constraint_km": 814.7753434966235
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 57.917,
+          "distance_constraint_km": 2704.4232790598644
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 33.646,
+          "distance_constraint_km": 1095.7936861765563
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.024853478108950246,
+          "b": 6.09254466778571,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 54.817,
+          "distance_constraint_km": 1960.4682740428036
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 61.636,
+          "distance_constraint_km": 2793.2807692151764
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 92.092,
+          "distance_constraint_km": 6558.136936457534
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 19.982499999999998,
+          "distance_constraint_km": 1998.2499999999998
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 40.141,
+          "distance_constraint_km": 1231.5507515817656
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 56.261,
+          "distance_constraint_km": 1981.918574082379
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 41.466,
+          "distance_constraint_km": 4146.6
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 56.499,
+          "distance_constraint_km": 2020.2350370524396
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 56.407,
+          "distance_constraint_km": 1985.9496522385837
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 14.441,
+          "distance_constraint_km": 567.4214388908107
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 93.179,
+          "distance_constraint_km": 3703.6317332904127
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 30.018,
+          "distance_constraint_km": 1110.8533588879689
+        }
+      ],
+      "error_km": 295.70320641622936
+    },
+    {
+      "anchor_id": 74,
+      "location": "Thiruparankundram",
+      "true_lat": 9.8824600386768,
+      "true_lon": 78.0804665189796,
+      "status": "ok",
+      "inflation_factor": 1.0,
+      "confidence_area_km2": 3318956.809412935,
+      "num_landmarks_used": 18,
+      "est_lat": 14.004989970355611,
+      "est_lon": 78.12500473985068,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 220.292,
+          "distance_constraint_km": 7377.446131307809
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 48.892,
+          "distance_constraint_km": 2563.3289475670013
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 43.683,
+          "distance_constraint_km": 1946.2036893959405
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 80.724,
+          "distance_constraint_km": 3367.541295349085
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 57.964,
+          "distance_constraint_km": 2706.6179351041314
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 88.187,
+          "distance_constraint_km": 4041.4531688010597
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.024853478108950246,
+          "b": 6.09254466778571,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 61.435,
+          "distance_constraint_km": 2226.7489117462533
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 56.482,
+          "distance_constraint_km": 2493.4824102106527
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 101.647,
+          "distance_constraint_km": 7513.636936457534
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 36.4995,
+          "distance_constraint_km": 3649.95
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 91.491,
+          "distance_constraint_km": 3473.098655601714
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 89.164,
+          "distance_constraint_km": 3153.132701005413
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 66.355,
+          "distance_constraint_km": 6635.5
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 83.051,
+          "distance_constraint_km": 2979.5542140715847
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 71.407,
+          "distance_constraint_km": 2526.825684677015
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 68.802,
+          "distance_constraint_km": 2948.3665804776924
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 96.447,
+          "distance_constraint_km": 3848.8733887305984
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 76.416,
+          "distance_constraint_km": 3150.9355565000315
+        }
+      ],
+      "error_km": 458.4306395923837
+    },
+    {
+      "anchor_id": 75,
+      "location": "Tiruchirappalli",
+      "true_lat": 10.7625558,
+      "true_lon": 78.807283,
+      "status": "ok",
+      "inflation_factor": 1.0,
+      "confidence_area_km2": 49593.09637964517,
+      "num_landmarks_used": 18,
+      "est_lat": 11.291189513392963,
+      "est_lon": 79.88088052547049,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 49.825,
+          "distance_constraint_km": 1668.6091800537995
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 35.85,
+          "distance_constraint_km": 1392.1918607874159
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 17.294,
+          "distance_constraint_km": 336.11542004695315
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 51.572,
+          "distance_constraint_km": 1908.7321088985143
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 33.013,
+          "distance_constraint_km": 1541.535744455053
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 65.784,
+          "distance_constraint_km": 2831.5081844913343
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.024853478108950246,
+          "b": 6.09254466778571,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 58.997,
+          "distance_constraint_km": 2128.6539896064814
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 28.595,
+          "distance_constraint_km": 871.348759151446
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 60.659,
+          "distance_constraint_km": 3414.8369364575337
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 24.562,
+          "distance_constraint_km": 2456.2000000000003
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 68.078,
+          "distance_constraint_km": 2451.066307465024
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 53.495,
+          "distance_constraint_km": 1883.4601272821142
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 59.501,
+          "distance_constraint_km": 5950.099999999999
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 53.657,
+          "distance_constraint_km": 1917.5540675929483
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 54.796,
+          "distance_constraint_km": 1927.8595663546962
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 43.436,
+          "distance_constraint_km": 1837.3668847124777
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 78.472,
+          "distance_constraint_km": 3049.99984021856
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.022966089160129714,
+          "b": 4.63733598517179,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 54.481,
+          "distance_constraint_km": 2170.315706226523
+        }
+      ],
+      "error_km": 131.09179258350855
+    },
+    {
+      "anchor_id": 81,
+      "location": "Durgapur",
+      "true_lat": 23.5182222999999,
+      "true_lon": 87.3458512,
+      "status": "fallback_centroid",
+      "inflation_factor": null,
+      "confidence_area_km2": null,
+      "num_landmarks_used": 11,
+      "est_lat": 21.944158348144896,
+      "est_lon": 82.9093106686653,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 51.841,
+          "distance_constraint_km": 1736.1238033751936
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 72.125,
+          "distance_constraint_km": 2584.799719942661
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 62.065,
+          "distance_constraint_km": 2189.96809167436
+        },
+        {
+          "landmark_anchor_id": 847,
+          "m": 0.024505819129011733,
+          "b": 4.944293542750664,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 42.77,
+          "distance_constraint_km": 1543.5397714361065
+        },
+        {
+          "landmark_anchor_id": 869,
+          "m": 0.014838127258048684,
+          "b": 11.843742991793238,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 51.32,
+          "distance_constraint_km": 2660.4608736451933
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 42.134,
+          "distance_constraint_km": 1780.340881247749
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 87.732,
+          "distance_constraint_km": 3461.547493026431
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 27.672,
+          "distance_constraint_km": 1007.701653305877
+        },
+        {
+          "landmark_anchor_id": 955,
+          "m": 0.017234711901970668,
+          "b": 0.0,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 62.684,
+          "distance_constraint_km": 3637.078493481085
+        },
+        {
+          "landmark_anchor_id": 990,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 39.623,
+          "distance_constraint_km": 3962.2999999999997
+        },
+        {
+          "landmark_anchor_id": 1006,
+          "m": 0.025388726255505322,
+          "b": 2.871562955913671,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 42.181,
+          "distance_constraint_km": 1548.3028430999927
+        }
+      ],
+      "error_km": 487.4713382816177
+    },
+    {
+      "anchor_id": 83,
+      "location": "Chennai",
+      "true_lat": 13.0826802,
+      "true_lon": 80.2707184,
+      "status": "ok",
+      "inflation_factor": 1.0,
+      "confidence_area_km2": 327446.8412086619,
+      "num_landmarks_used": 28,
+      "est_lat": 16.527628138306337,
+      "est_lon": 80.12737926401385,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 46.72,
+          "distance_constraint_km": 1564.6246039561165
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 36.159,
+          "distance_constraint_km": 1419.9392430765502
+        },
+        {
+          "landmark_anchor_id": 67,
+          "m": 0.011319290108239255,
+          "b": 10.745805256883555,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 51.84,
+          "distance_constraint_km": 3630.4568882110534
+        },
+        {
+          "landmark_anchor_id": 74,
+          "m": 0.024428298809338517,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 43.683,
+          "distance_constraint_km": 1788.2129386472357
+        },
+        {
+          "landmark_anchor_id": 75,
+          "m": 0.01751047938462164,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 17.294,
+          "distance_constraint_km": 987.6371525949336
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 50.173,
+          "distance_constraint_km": 1838.724080226576
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 26.019,
+          "distance_constraint_km": 1214.952247144338
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 55.783500000000004,
+          "distance_constraint_km": 2291.399501922508
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.024853478108950246,
+          "b": 6.09254466778571,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 35.8425,
+          "distance_constraint_km": 1197.0137620899316
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 37.1285,
+          "distance_constraint_km": 1367.7261934869337
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 90.899,
+          "distance_constraint_km": 6438.836936457534
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 40.7495,
+          "distance_constraint_km": 4074.95
+        },
+        {
+          "landmark_anchor_id": 141,
+          "m": 0.01,
+          "b": 8.241854197572533,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 55.903,
+          "distance_constraint_km": 4766.114580242747
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 65.71000000000001,
+          "distance_constraint_km": 2347.6975550459542
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.029021669256172836,
+          "b": 0.5824045168044555,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 45.7235,
+          "distance_constraint_km": 1555.4272597050617
+        },
+        {
+          "landmark_anchor_id": 344,
+          "m": 0.02208872537953746,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 21.883,
+          "distance_constraint_km": 990.6864078391757
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 34.189,
+          "distance_constraint_km": 3418.9
+        },
+        {
+          "landmark_anchor_id": 647,
+          "m": 0.01,
+          "b": 11.622654549119503,
+          "n_calibration_pairs": 16,
+          "rtt_to_target_ms": 51.435,
+          "distance_constraint_km": 3981.23454508805
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.02910677468698926,
+          "b": 0.5823661145771656,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 45.0645,
+          "distance_constraint_km": 1528.239881051004
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 49.0245,
+          "distance_constraint_km": 1719.7484982734693
+        },
+        {
+          "landmark_anchor_id": 847,
+          "m": 0.024505819129011733,
+          "b": 4.944293542750664,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 33.204,
+          "distance_constraint_km": 1153.1835074957148
+        },
+        {
+          "landmark_anchor_id": 869,
+          "m": 0.014838127258048684,
+          "b": 11.843742991793238,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 67.461,
+          "distance_constraint_km": 3748.2666134999045
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 40.3455,
+          "distance_constraint_km": 1702.0067743378663
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 70.0455,
+          "distance_constraint_km": 2675.4959205225005
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 48.496,
+          "distance_constraint_km": 1923.3159401948292
+        },
+        {
+          "landmark_anchor_id": 955,
+          "m": 0.017234711901970668,
+          "b": 0.0,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 16.245,
+          "distance_constraint_km": 942.5745026896852
+        },
+        {
+          "landmark_anchor_id": 990,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 55.715,
+          "distance_constraint_km": 5571.5
+        },
+        {
+          "landmark_anchor_id": 1006,
+          "m": 0.025388726255505322,
+          "b": 2.871562955913671,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 48.417,
+          "distance_constraint_km": 1793.9236724886975
+        }
+      ],
+      "error_km": 383.37096317113713
+    },
+    {
+      "anchor_id": 84,
+      "location": "Haldia",
+      "true_lat": 22.0619697,
+      "true_lon": 88.0810686,
+      "status": "ok",
+      "inflation_factor": 1.0,
+      "confidence_area_km2": 28645.289051271975,
+      "num_landmarks_used": 28,
+      "est_lat": 26.15848899596488,
+      "est_lon": 86.34806187518323,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 45.235,
+          "distance_constraint_km": 1514.8928501702683
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 59.342,
+          "distance_constraint_km": 3501.711293591128
+        },
+        {
+          "landmark_anchor_id": 67,
+          "m": 0.024487949518571573,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 29.711,
+          "distance_constraint_km": 1213.2906423000948
+        },
+        {
+          "landmark_anchor_id": 74,
+          "m": 0.024428298809338517,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 80.724,
+          "distance_constraint_km": 3304.528106113579
+        },
+        {
+          "landmark_anchor_id": 75,
+          "m": 0.01751047938462164,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 51.572,
+          "distance_constraint_km": 2945.2077734258078
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 50.173,
+          "distance_constraint_km": 2342.182046593066
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 60.956500000000005,
+          "distance_constraint_km": 2846.3521523907084
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 49.9755,
+          "distance_constraint_km": 1977.7200630584766
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.024853478108950246,
+          "b": 6.09254466778571,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 45.301,
+          "distance_constraint_km": 1577.5842383241534
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 57.4805,
+          "distance_constraint_km": 2551.563252559511
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 70.145,
+          "distance_constraint_km": 4363.436936457533
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 45.700500000000005,
+          "distance_constraint_km": 4570.05
+        },
+        {
+          "landmark_anchor_id": 141,
+          "m": 0.01,
+          "b": 8.241854197572533,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 47.849,
+          "distance_constraint_km": 3960.7145802427467
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 62.32899999999999,
+          "distance_constraint_km": 2200.1089773732865
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 56.6,
+          "distance_constraint_km": 1993.9856071500903
+        },
+        {
+          "landmark_anchor_id": 344,
+          "m": 0.02208872537953746,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 53.311,
+          "distance_constraint_km": 2413.4937206193986
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 38.960499999999996,
+          "distance_constraint_km": 3896.0499999999997
+        },
+        {
+          "landmark_anchor_id": 647,
+          "m": 0.01,
+          "b": 11.622654549119503,
+          "n_calibration_pairs": 16,
+          "rtt_to_target_ms": 45.96,
+          "distance_constraint_km": 3433.73454508805
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 52.682,
+          "distance_constraint_km": 1882.3274858818281
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 57.673500000000004,
+          "distance_constraint_km": 2031.6176185774689
+        },
+        {
+          "landmark_anchor_id": 847,
+          "m": 0.024505819129011733,
+          "b": 4.944293542750664,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 46.826,
+          "distance_constraint_km": 1709.0514802529817
+        },
+        {
+          "landmark_anchor_id": 869,
+          "m": 0.014838127258048684,
+          "b": 11.843742991793238,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 84.655,
+          "distance_constraint_km": 4907.038182241736
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 37.413,
+          "distance_constraint_km": 1573.566870220879
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 78.361,
+          "distance_constraint_km": 3045.066601615788
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 25.197,
+          "distance_constraint_km": 898.877922992289
+        },
+        {
+          "landmark_anchor_id": 955,
+          "m": 0.017234711901970668,
+          "b": 0.0,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 54.811,
+          "distance_constraint_km": 3180.267840376998
+        },
+        {
+          "landmark_anchor_id": 990,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 39.417,
+          "distance_constraint_km": 3941.7000000000003
+        },
+        {
+          "landmark_anchor_id": 1006,
+          "m": 0.025388726255505322,
+          "b": 2.871562955913671,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 39.292,
+          "distance_constraint_km": 1434.5121798376504
+        }
+      ],
+      "error_km": 488.2703815988434
+    },
+    {
+      "anchor_id": 101,
+      "location": "Visakhapatnam",
+      "true_lat": 17.6868159,
+      "true_lon": 83.2184815,
+      "status": "dominated_circle_inflated",
+      "inflation_factor": 1.1,
+      "confidence_area_km2": 103606.74758916482,
+      "num_landmarks_used": 28,
+      "est_lat": 18.0032019,
+      "est_lon": 79.5523312,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 43.659,
+          "distance_constraint_km": 1462.1135613039403
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.01,
+          "b": 22.354398968334632,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 31.424,
+          "distance_constraint_km": 906.9601031665368
+        },
+        {
+          "landmark_anchor_id": 67,
+          "m": 0.024487949518571573,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 57.917,
+          "distance_constraint_km": 2365.1224842682705
+        },
+        {
+          "landmark_anchor_id": 74,
+          "m": 0.024428298809338517,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 57.964,
+          "distance_constraint_km": 2372.821801976704
+        },
+        {
+          "landmark_anchor_id": 75,
+          "m": 0.01751047938462164,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 33.013,
+          "distance_constraint_km": 1885.3281669143369
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 26.019,
+          "distance_constraint_km": 868.4592053389275
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 60.956500000000005,
+          "distance_constraint_km": 2378.3463655617065
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 53.602000000000004,
+          "distance_constraint_km": 2173.5806837610266
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.024853478108950246,
+          "b": 6.09254466778571,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 36.615,
+          "distance_constraint_km": 1228.0959308155157
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.012859168867538686,
+          "b": 18.19055228472144,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 20.313499999999998,
+          "distance_constraint_km": 165.0921406466373
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 75.95349999999999,
+          "distance_constraint_km": 4944.286936457533
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 18.680999999999997,
+          "distance_constraint_km": 1868.0999999999997
+        },
+        {
+          "landmark_anchor_id": 141,
+          "m": 0.01,
+          "b": 8.241854197572533,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 65.086,
+          "distance_constraint_km": 5684.4145802427465
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 57.159,
+          "distance_constraint_km": 1974.426354904287
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 45.212,
+          "distance_constraint_km": 1588.6187263975905
+        },
+        {
+          "landmark_anchor_id": 344,
+          "m": 0.02208872537953746,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 19.68,
+          "distance_constraint_km": 890.9522691712735
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 61.9105,
+          "distance_constraint_km": 6191.05
+        },
+        {
+          "landmark_anchor_id": 647,
+          "m": 0.01,
+          "b": 11.622654549119503,
+          "n_calibration_pairs": 16,
+          "rtt_to_target_ms": 44.793,
+          "distance_constraint_km": 3317.0345450880495
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 44.186,
+          "distance_constraint_km": 1575.368472325235
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 43.673,
+          "distance_constraint_km": 1526.7819591005182
+        },
+        {
+          "landmark_anchor_id": 847,
+          "m": 0.024505819129011733,
+          "b": 4.944293542750664,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 39.367,
+          "distance_constraint_km": 1404.6747948325988
+        },
+        {
+          "landmark_anchor_id": 869,
+          "m": 0.014838127258048684,
+          "b": 11.843742991793238,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 51.387,
+          "distance_constraint_km": 2664.9762682657415
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 33.491,
+          "distance_constraint_km": 1401.788079446174
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 64.28,
+          "distance_constraint_km": 2419.256396519933
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 54.4535,
+          "distance_constraint_km": 2185.2623536668293
+        },
+        {
+          "landmark_anchor_id": 955,
+          "m": 0.017234711901970668,
+          "b": 0.0,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 48.091,
+          "distance_constraint_km": 2790.3570581009326
+        },
+        {
+          "landmark_anchor_id": 990,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 51.191,
+          "distance_constraint_km": 5119.1
+        },
+        {
+          "landmark_anchor_id": 1006,
+          "m": 0.025388726255505322,
+          "b": 2.871562955913671,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 37.003,
+          "distance_constraint_km": 1344.3540530783905
+        }
+      ],
+      "error_km": 389.6296846275883
+    },
+    {
+      "anchor_id": 104,
+      "location": "Shillong",
+      "true_lat": 25.590549,
+      "true_lon": 91.8878483,
+      "status": "ok",
+      "inflation_factor": 1.0,
+      "confidence_area_km2": 137718.62239879929,
+      "num_landmarks_used": 27,
+      "est_lat": 22.33398201376367,
+      "est_lon": 92.4314196536103,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 36.131,
+          "distance_constraint_km": 1210.0053845363539
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 65.95,
+          "distance_constraint_km": 4095.0922067516485
+        },
+        {
+          "landmark_anchor_id": 67,
+          "m": 0.024487949518571573,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 33.646,
+          "distance_constraint_km": 1373.9819242310589
+        },
+        {
+          "landmark_anchor_id": 74,
+          "m": 0.01,
+          "b": 21.558017465797956,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 88.187,
+          "distance_constraint_km": 6662.898253420203
+        },
+        {
+          "landmark_anchor_id": 75,
+          "m": 0.01,
+          "b": 10.534971121755085,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 65.784,
+          "distance_constraint_km": 5524.902887824492
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 55.783500000000004,
+          "distance_constraint_km": 2684.4989299604727
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 49.9755,
+          "distance_constraint_km": 1828.8408881874707
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 53.602000000000004,
+          "distance_constraint_km": 2502.9351762723704
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.024853478108950246,
+          "b": 6.09254466778571,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 69.546,
+          "distance_constraint_km": 2553.1016244106054
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 59.0205,
+          "distance_constraint_km": 2641.1421180750267
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 100.3115,
+          "distance_constraint_km": 7380.086936457533
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 53.9495,
+          "distance_constraint_km": 5394.95
+        },
+        {
+          "landmark_anchor_id": 141,
+          "m": 0.01,
+          "b": 8.241854197572533,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 44.762,
+          "distance_constraint_km": 3652.0145802427464
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 47.3635,
+          "distance_constraint_km": 1546.829811694406
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 65.2165,
+          "distance_constraint_km": 2300.698263279693
+        },
+        {
+          "landmark_anchor_id": 344,
+          "m": 0.02208872537953746,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 50.529,
+          "distance_constraint_km": 2287.547114276183
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 50.528999999999996,
+          "distance_constraint_km": 5052.9
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 61.9105,
+          "distance_constraint_km": 2215.751598006006
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.01,
+          "b": 21.615222134637285,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 78.9375,
+          "distance_constraint_km": 5732.227786536271
+        },
+        {
+          "landmark_anchor_id": 847,
+          "m": 0.024505819129011733,
+          "b": 4.944293542750664,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 61.909,
+          "distance_constraint_km": 2324.5379457571553
+        },
+        {
+          "landmark_anchor_id": 869,
+          "m": 0.014838127258048684,
+          "b": 11.843742991793238,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 49.882,
+          "distance_constraint_km": 2563.5483741773114
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 25.011499999999998,
+          "distance_constraint_km": 1030.3963771580268
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 55.5645,
+          "distance_constraint_km": 2031.9082790202579
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 39.64,
+          "distance_constraint_km": 1533.9248470000268
+        },
+        {
+          "landmark_anchor_id": 955,
+          "m": 0.017234711901970668,
+          "b": 0.0,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 51.023,
+          "distance_constraint_km": 2960.4788458440016
+        },
+        {
+          "landmark_anchor_id": 990,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 50.482,
+          "distance_constraint_km": 5048.2
+        },
+        {
+          "landmark_anchor_id": 1006,
+          "m": 0.025388726255505322,
+          "b": 2.871562955913671,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 22.337,
+          "distance_constraint_km": 766.696085821376
+        }
+      ],
+      "error_km": 366.3005577345341
+    },
+    {
+      "anchor_id": 107,
+      "location": "Indore",
+      "true_lat": 22.7524151,
+      "true_lon": 75.8650773,
+      "status": "ok",
+      "inflation_factor": 1.0,
+      "confidence_area_km2": 259595.18136843666,
+      "num_landmarks_used": 28,
+      "est_lat": 20.185510891759613,
+      "est_lon": 75.46059644035424,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 61.29600000000001,
+          "distance_constraint_km": 2052.766047176672
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 47.605000000000004,
+          "distance_constraint_km": 2447.759753372451
+        },
+        {
+          "landmark_anchor_id": 67,
+          "m": 0.011319290108239255,
+          "b": 10.745805256883555,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 54.817,
+          "distance_constraint_km": 3893.45924715166
+        },
+        {
+          "landmark_anchor_id": 74,
+          "m": 0.024428298809338517,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 61.435,
+          "distance_constraint_km": 2514.911106970513
+        },
+        {
+          "landmark_anchor_id": 75,
+          "m": 0.01751047938462164,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 58.997,
+          "distance_constraint_km": 3369.239568153307
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 35.8425,
+          "distance_constraint_km": 1467.826446005485
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 45.301,
+          "distance_constraint_km": 1594.9219961024276
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 36.615,
+          "distance_constraint_km": 1709.7304481029223
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 69.546,
+          "distance_constraint_km": 3034.6869119373546
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 46.068,
+          "distance_constraint_km": 1887.7198741856023
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 79.484,
+          "distance_constraint_km": 5297.336936457533
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 40.451,
+          "distance_constraint_km": 4045.1
+        },
+        {
+          "landmark_anchor_id": 141,
+          "m": 0.01,
+          "b": 8.241854197572533,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 76.452,
+          "distance_constraint_km": 6821.014580242746
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 74.74,
+          "distance_constraint_km": 2741.8782283332002
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 39.971,
+          "distance_constraint_km": 1402.0602594127067
+        },
+        {
+          "landmark_anchor_id": 344,
+          "m": 0.02208872537953746,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 33.301,
+          "distance_constraint_km": 1507.6017030321434
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 48.119,
+          "distance_constraint_km": 4811.9
+        },
+        {
+          "landmark_anchor_id": 647,
+          "m": 0.01,
+          "b": 11.622654549119503,
+          "n_calibration_pairs": 16,
+          "rtt_to_target_ms": 68.223,
+          "distance_constraint_km": 5660.0345450880495
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 32.825,
+          "distance_constraint_km": 1164.8975032790422
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 33.366,
+          "distance_constraint_km": 1155.1280080109907
+        },
+        {
+          "landmark_anchor_id": 847,
+          "m": 0.024505819129011733,
+          "b": 4.944293542750664,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 18.861,
+          "distance_constraint_km": 567.8939513910698
+        },
+        {
+          "landmark_anchor_id": 869,
+          "m": 0.014838127258048684,
+          "b": 11.843742991793238,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 50.314,
+          "distance_constraint_km": 2592.6625603874127
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 49.438,
+          "distance_constraint_km": 2100.247124954645
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 42.629,
+          "distance_constraint_km": 1457.0082074331945
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 66.699,
+          "distance_constraint_km": 2723.6869959112905
+        },
+        {
+          "landmark_anchor_id": 955,
+          "m": 0.017234711901970668,
+          "b": 0.0,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 35.146,
+          "distance_constraint_km": 2039.256600278958
+        },
+        {
+          "landmark_anchor_id": 990,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 48.976,
+          "distance_constraint_km": 4897.599999999999
+        },
+        {
+          "landmark_anchor_id": 1006,
+          "m": 0.025388726255505322,
+          "b": 2.871562955913671,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 49.589,
+          "distance_constraint_km": 1840.0858937913854
+        }
+      ],
+      "error_km": 288.47895167896013
+    },
+    {
+      "anchor_id": 108,
+      "location": "Hanamkonda",
+      "true_lat": 18.0032019,
+      "true_lon": 79.5523312,
+      "status": "ok",
+      "inflation_factor": 1.0,
+      "confidence_area_km2": 307061.5756795332,
+      "num_landmarks_used": 28,
+      "est_lat": 16.477292352240596,
+      "est_lon": 80.87692380512462,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 43.2575,
+          "distance_constraint_km": 1448.6675686136925
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 32.064,
+          "distance_constraint_km": 1052.2190797302535
+        },
+        {
+          "landmark_anchor_id": 67,
+          "m": 0.011319290108239255,
+          "b": 10.745805256883555,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 61.636,
+          "distance_constraint_km": 4495.882184879573
+        },
+        {
+          "landmark_anchor_id": 74,
+          "m": 0.024428298809338517,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 56.482,
+          "distance_constraint_km": 2312.1544582714823
+        },
+        {
+          "landmark_anchor_id": 75,
+          "m": 0.01751047938462164,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 28.595,
+          "distance_constraint_km": 1633.0221104690715
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 37.1285,
+          "distance_constraint_km": 1546.2899540725887
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 57.4805,
+          "distance_constraint_km": 2204.4021856734594
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 20.313499999999998,
+          "distance_constraint_km": 948.535011813156
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 59.0205,
+          "distance_constraint_km": 2466.2239412480703
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.030405430499440403,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 46.068,
+          "distance_constraint_km": 1515.1240828788086
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 57.0315,
+          "distance_constraint_km": 3052.0869364575337
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 40.214,
+          "distance_constraint_km": 4021.3999999999996
+        },
+        {
+          "landmark_anchor_id": 141,
+          "m": 0.01,
+          "b": 8.241854197572533,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 52.678,
+          "distance_constraint_km": 4443.614580242746
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 68.957,
+          "distance_constraint_km": 2489.4367185192305
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 47.1605,
+          "distance_constraint_km": 1657.9774695611175
+        },
+        {
+          "landmark_anchor_id": 344,
+          "m": 0.02208872537953746,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 39.348,
+          "distance_constraint_km": 1781.361274763784
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 52.3255,
+          "distance_constraint_km": 5232.549999999999
+        },
+        {
+          "landmark_anchor_id": 647,
+          "m": 0.01,
+          "b": 11.622654549119503,
+          "n_calibration_pairs": 16,
+          "rtt_to_target_ms": 48.165,
+          "distance_constraint_km": 3654.23454508805
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 47.0235,
+          "distance_constraint_km": 1677.886857561444
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 31.451499999999996,
+          "distance_constraint_km": 1086.0941970707654
+        },
+        {
+          "landmark_anchor_id": 847,
+          "m": 0.024505819129011733,
+          "b": 4.944293542750664,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 36.806,
+          "distance_constraint_km": 1300.169004329636
+        },
+        {
+          "landmark_anchor_id": 869,
+          "m": 0.014838127258048684,
+          "b": 11.843742991793238,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 59.228,
+          "distance_constraint_km": 3193.412226768981
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 31.771,
+          "distance_constraint_km": 1326.4541885403878
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 70.84700000000001,
+          "distance_constraint_km": 2711.1174587217997
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 45.5715,
+          "distance_constraint_km": 1794.7280616889348
+        },
+        {
+          "landmark_anchor_id": 955,
+          "m": 0.017234711901970668,
+          "b": 0.0,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 71.922,
+          "distance_constraint_km": 4173.089774234997
+        },
+        {
+          "landmark_anchor_id": 990,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 51.621,
+          "distance_constraint_km": 5162.1
+        },
+        {
+          "landmark_anchor_id": 1006,
+          "m": 0.025388726255505322,
+          "b": 2.871562955913671,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 44.93,
+          "distance_constraint_km": 1656.5792478449496
+        }
+      ],
+      "error_km": 220.39911582706142
+    },
+    {
+      "anchor_id": 113,
+      "location": "Kutabandh",
+      "true_lat": 24.5304128200578,
+      "true_lon": 86.6245043705522,
+      "status": "ok",
+      "inflation_factor": 1.0,
+      "confidence_area_km2": 1069559.781839516,
+      "num_landmarks_used": 28,
+      "est_lat": 21.507363155388145,
+      "est_lon": 65.2514178423188,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 94.888,
+          "distance_constraint_km": 3177.7418540279964
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 72.12,
+          "distance_constraint_km": 4649.141878997473
+        },
+        {
+          "landmark_anchor_id": 67,
+          "m": 0.024487949518571573,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 92.092,
+          "distance_constraint_km": 3760.7068705429074
+        },
+        {
+          "landmark_anchor_id": 74,
+          "m": 0.024428298809338517,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 101.647,
+          "distance_constraint_km": 4161.03474062394
+        },
+        {
+          "landmark_anchor_id": 75,
+          "m": 0.01751047938462164,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 60.659,
+          "distance_constraint_km": 3464.1541597812
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 90.899,
+          "distance_constraint_km": 4827.022505022975
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 70.145,
+          "distance_constraint_km": 2838.152492403812
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 75.95349999999999,
+          "distance_constraint_km": 3546.6342097497004
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 100.3115,
+          "distance_constraint_km": 4696.275199880079
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.024853478108950246,
+          "b": 6.09254466778571,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 79.484,
+          "distance_constraint_km": 2952.9651749541054
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 57.0315,
+          "distance_constraint_km": 2525.4457781332344
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 61.5205,
+          "distance_constraint_km": 6152.049999999999
+        },
+        {
+          "landmark_anchor_id": 141,
+          "m": 0.01,
+          "b": 8.241854197572533,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 118.952,
+          "distance_constraint_km": 11071.014580242745
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 106.27799999999999,
+          "distance_constraint_km": 4118.585877738869
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 76.30000000000001,
+          "distance_constraint_km": 2695.2261718519044
+        },
+        {
+          "landmark_anchor_id": 344,
+          "m": 0.02208872537953746,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 60.539,
+          "distance_constraint_km": 2740.719482894295
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 99.345,
+          "distance_constraint_km": 9934.5
+        },
+        {
+          "landmark_anchor_id": 647,
+          "m": 0.01,
+          "b": 11.622654549119503,
+          "n_calibration_pairs": 16,
+          "rtt_to_target_ms": 107.919,
+          "distance_constraint_km": 9629.634545088049
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 71.93,
+          "distance_constraint_km": 2577.754403600437
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 61.656,
+          "distance_constraint_km": 2175.220205189872
+        },
+        {
+          "landmark_anchor_id": 847,
+          "m": 0.025335308763029193,
+          "b": 4.408411174323781,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 41.378,
+          "distance_constraint_km": 1459.2120890045937
+        },
+        {
+          "landmark_anchor_id": 869,
+          "m": 0.014838127258048684,
+          "b": 11.843742991793238,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 79.557,
+          "distance_constraint_km": 4563.463827382723
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 92.8435,
+          "distance_constraint_km": 4001.3548003680735
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 76.7955,
+          "distance_constraint_km": 2975.4901598802894
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 103.36699999999999,
+          "distance_constraint_km": 4335.9490335430655
+        },
+        {
+          "landmark_anchor_id": 955,
+          "m": 0.017234711901970668,
+          "b": 0.0,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 70.62,
+          "distance_constraint_km": 4097.54456016901
+        },
+        {
+          "landmark_anchor_id": 990,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 88.814,
+          "distance_constraint_km": 8881.4
+        },
+        {
+          "landmark_anchor_id": 1006,
+          "m": 0.025388726255505322,
+          "b": 2.871562955913671,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 107.727,
+          "distance_constraint_km": 4129.9999058184085
+        }
+      ],
+      "error_km": 2210.7005641377123
+    },
+    {
+      "anchor_id": 121,
+      "location": "Bhopal",
+      "true_lat": 23.3023228,
+      "true_lon": 77.3667981,
+      "status": "ok_inflated",
+      "inflation_factor": 3.0,
+      "confidence_area_km2": 602210.8361354657,
+      "num_landmarks_used": 27,
+      "est_lat": 19.370474688919572,
+      "est_lon": 81.55828764264577,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 51.9735,
+          "distance_constraint_km": 1740.5611484099577
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 44.144999999999996,
+          "distance_constraint_km": 2137.0609096170933
+        },
+        {
+          "landmark_anchor_id": 67,
+          "m": 0.032274998495789846,
+          "b": 3.9047911357247287,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 19.982499999999998,
+          "distance_constraint_km": 498.1474705993417
+        },
+        {
+          "landmark_anchor_id": 75,
+          "m": 0.01920007158295482,
+          "b": 11.473405084878118,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 24.562,
+          "distance_constraint_km": 681.695110279771
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 40.7495,
+          "distance_constraint_km": 1767.2202516705527
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 45.700500000000005,
+          "distance_constraint_km": 1614.913566834693
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.023471387288484503,
+          "b": 8.075866285467146,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 18.680999999999997,
+          "distance_constraint_km": 451.8324197963333
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 53.9495,
+          "distance_constraint_km": 2192.3485220883767
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.030405430499440403,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 40.451,
+          "distance_constraint_km": 1330.3873464559063
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 40.214,
+          "distance_constraint_km": 1547.2038490376626
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 61.5205,
+          "distance_constraint_km": 3500.986936457534
+        },
+        {
+          "landmark_anchor_id": 141,
+          "m": 0.023015140856700516,
+          "b": 11.242388075620738,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 25.145,
+          "distance_constraint_km": 604.063733997601
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 71.8385,
+          "distance_constraint_km": 2615.2209499785
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 32.284,
+          "distance_constraint_km": 1128.4340553079942
+        },
+        {
+          "landmark_anchor_id": 344,
+          "m": 0.023663804700075525,
+          "b": 7.980736102250326,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 14.96,
+          "distance_constraint_km": 294.93414039744
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 54.6385,
+          "distance_constraint_km": 5463.85
+        },
+        {
+          "landmark_anchor_id": 647,
+          "m": 0.03598514193914239,
+          "b": 5.896556627336643,
+          "n_calibration_pairs": 16,
+          "rtt_to_target_ms": 20.88,
+          "distance_constraint_km": 416.37860976074967
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 32.230000000000004,
+          "distance_constraint_km": 1143.4002559784099
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.02607694494761178,
+          "b": 4.749949155463263,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 33.054,
+          "distance_constraint_km": 1085.4051692558
+        },
+        {
+          "landmark_anchor_id": 847,
+          "m": 0.023142121873912395,
+          "b": 6.971752622052604,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 20.776,
+          "distance_constraint_km": 596.4987762642725
+        },
+        {
+          "landmark_anchor_id": 869,
+          "m": 0.014838127258048684,
+          "b": 11.843742991793238,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 21.372500000000002,
+          "distance_constraint_km": 642.1805691845684
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 48.739000000000004,
+          "distance_constraint_km": 2069.631782080724
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 46.2975,
+          "distance_constraint_km": 1620.0495210752758
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 47.473,
+          "distance_constraint_km": 1878.3354649985458
+        },
+        {
+          "landmark_anchor_id": 955,
+          "m": 0.01921718580145139,
+          "b": 11.015770474016437,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 19.7155,
+          "distance_constraint_km": 452.7056987358945
+        },
+        {
+          "landmark_anchor_id": 990,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 26.2935,
+          "distance_constraint_km": 2629.35
+        },
+        {
+          "landmark_anchor_id": 1006,
+          "m": 0.03164217781991724,
+          "b": 0.514532104832405,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 31.7205,
+          "distance_constraint_km": 986.2142888131085
+        }
+      ],
+      "error_km": 616.0310936356269
+    },
+    {
+      "anchor_id": 141,
+      "location": "Imphal",
+      "true_lat": 24.8420384,
+      "true_lon": 93.9409458,
+      "status": "dominated_circle_inflated",
+      "inflation_factor": 1.05,
+      "confidence_area_km2": 3797284.2731242897,
+      "num_landmarks_used": 18,
+      "est_lat": 22.5735314,
+      "est_lon": 88.4331189,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 63.814,
+          "distance_constraint_km": 2137.092347535437
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 72.045,
+          "distance_constraint_km": 4642.4070774709835
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 55.903,
+          "distance_constraint_km": 2691.7900568765053
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 47.849,
+          "distance_constraint_km": 1722.427683776551
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 65.086,
+          "distance_constraint_km": 3039.1783680247654
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 44.762,
+          "distance_constraint_km": 1696.1484799803732
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.024853478108950246,
+          "b": 6.09254466778571,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 76.452,
+          "distance_constraint_km": 2830.9701774447576
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 52.678,
+          "distance_constraint_km": 2272.2109787684312
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 118.952,
+          "distance_constraint_km": 9244.136936457533
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 25.145,
+          "distance_constraint_km": 2514.5
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 80.703,
+          "distance_constraint_km": 3002.1771602060526
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 68.839,
+          "distance_constraint_km": 2429.6446564589987
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 53.494,
+          "distance_constraint_km": 5349.4
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 68.884,
+          "distance_constraint_km": 2467.7029493521572
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.01,
+          "b": 21.615222134637285,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 87.543,
+          "distance_constraint_km": 6592.777786536271
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 25.392,
+          "distance_constraint_km": 1047.061810582243
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 70.829,
+          "distance_constraint_km": 2710.3174740835116
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 69.271,
+          "distance_constraint_km": 2836.7757370694917
+        }
+      ],
+      "error_km": 614.7957995338452
+    },
+    {
+      "anchor_id": 144,
+      "location": "Thizama",
+      "true_lat": 25.7244125,
+      "true_lon": 94.1086406,
+      "status": "ok",
+      "inflation_factor": 1.0,
+      "confidence_area_km2": 504642.5673918016,
+      "num_landmarks_used": 28,
+      "est_lat": 25.381935321640338,
+      "est_lon": 92.05287773674884,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 36.278999999999996,
+          "distance_constraint_km": 1214.961815216694
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 77.1045,
+          "distance_constraint_km": 5096.736788447928
+        },
+        {
+          "landmark_anchor_id": 67,
+          "m": 0.011319290108239255,
+          "b": 10.745805256883555,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 40.141,
+          "distance_constraint_km": 2596.911507879794
+        },
+        {
+          "landmark_anchor_id": 74,
+          "m": 0.01,
+          "b": 21.558017465797956,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 91.491,
+          "distance_constraint_km": 6993.298253420204
+        },
+        {
+          "landmark_anchor_id": 75,
+          "m": 0.01,
+          "b": 10.534971121755085,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 68.078,
+          "distance_constraint_km": 5754.302887824491
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 65.71000000000001,
+          "distance_constraint_km": 3290.1505729061214
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 62.32899999999999,
+          "distance_constraint_km": 2447.0282950486508
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 57.159,
+          "distance_constraint_km": 2669.028613494877
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 47.3635,
+          "distance_constraint_km": 1836.6507286382205
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.024853478108950246,
+          "b": 6.09254466778571,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 74.74,
+          "distance_constraint_km": 2762.086458534467
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 68.957,
+          "distance_constraint_km": 3219.1293889808176
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 106.27799999999999,
+          "distance_constraint_km": 7976.7369364575325
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 71.8385,
+          "distance_constraint_km": 7183.849999999999
+        },
+        {
+          "landmark_anchor_id": 141,
+          "m": 0.01,
+          "b": 8.241854197572533,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 80.703,
+          "distance_constraint_km": 7246.114580242746
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 72.078,
+          "distance_constraint_km": 2544.9399960056576
+        },
+        {
+          "landmark_anchor_id": 344,
+          "m": 0.02208872537953746,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 62.566,
+          "distance_constraint_km": 2832.4857557403407
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 95.613,
+          "distance_constraint_km": 9561.3
+        },
+        {
+          "landmark_anchor_id": 647,
+          "m": 0.01,
+          "b": 11.622654549119503,
+          "n_calibration_pairs": 16,
+          "rtt_to_target_ms": 51.723,
+          "distance_constraint_km": 4010.0345450880495
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 71.93950000000001,
+          "distance_constraint_km": 2578.097636960699
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.01,
+          "b": 21.615222134637285,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 79.48849999999999,
+          "distance_constraint_km": 5787.32778653627
+        },
+        {
+          "landmark_anchor_id": 847,
+          "m": 0.024505819129011733,
+          "b": 4.944293542750664,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 63.24,
+          "distance_constraint_km": 2378.851576041983
+        },
+        {
+          "landmark_anchor_id": 869,
+          "m": 0.014838127258048684,
+          "b": 11.843742991793238,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 57.729,
+          "distance_constraint_km": 3092.388696377914
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 27.366999999999997,
+          "distance_constraint_km": 1133.5643888025495
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 76.756,
+          "distance_constraint_km": 2973.7346380351587
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 71.565,
+          "distance_constraint_km": 2937.641045085399
+        },
+        {
+          "landmark_anchor_id": 955,
+          "m": 0.017234711901970668,
+          "b": 0.0,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 78.229,
+          "distance_constraint_km": 4539.03728968368
+        },
+        {
+          "landmark_anchor_id": 990,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 61.749,
+          "distance_constraint_km": 6174.900000000001
+        },
+        {
+          "landmark_anchor_id": 1006,
+          "m": 0.025388726255505322,
+          "b": 2.871562955913671,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 28.778,
+          "distance_constraint_km": 1020.3913651819671
+        }
+      ],
+      "error_km": 209.71520167618206
+    },
+    {
+      "anchor_id": 308,
+      "location": "Jaipur",
+      "true_lat": 26.9109794224572,
+      "true_lon": 75.7915195190795,
+      "status": "ok",
+      "inflation_factor": 1.0,
+      "confidence_area_km2": 833154.2645311337,
+      "num_landmarks_used": 26,
+      "est_lat": 27.743027422080722,
+      "est_lon": 77.2370392940528,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 58.803,
+          "distance_constraint_km": 1969.2769817301266
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 68.166,
+          "distance_constraint_km": 4294.083142520974
+        },
+        {
+          "landmark_anchor_id": 67,
+          "m": 0.011319290108239255,
+          "b": 10.745805256883555,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 56.261,
+          "distance_constraint_km": 4021.029084676093
+        },
+        {
+          "landmark_anchor_id": 74,
+          "m": 0.024428298809338517,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 89.164,
+          "distance_constraint_km": 3650.0290378761106
+        },
+        {
+          "landmark_anchor_id": 75,
+          "m": 0.01751047938462164,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 53.495,
+          "distance_constraint_km": 3055.027725110788
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 45.7235,
+          "distance_constraint_km": 2070.701969497749
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 56.6,
+          "distance_constraint_km": 2160.340663696589
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 45.212,
+          "distance_constraint_km": 2111.165724965979
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 65.2165,
+          "distance_constraint_km": 2800.858549237316
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.030405430499440403,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 39.971,
+          "distance_constraint_km": 1314.6006928182005
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 47.1605,
+          "distance_constraint_km": 1951.2685174165767
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 76.30000000000001,
+          "distance_constraint_km": 4978.936936457535
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 32.284,
+          "distance_constraint_km": 3228.3999999999996
+        },
+        {
+          "landmark_anchor_id": 141,
+          "m": 0.01,
+          "b": 8.241854197572533,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 68.839,
+          "distance_constraint_km": 6059.714580242746
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 72.078,
+          "distance_constraint_km": 2625.6756865512903
+        },
+        {
+          "landmark_anchor_id": 344,
+          "m": 0.02208872537953746,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 46.325,
+          "distance_constraint_km": 2097.223773849555
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 61.420500000000004,
+          "distance_constraint_km": 6142.05
+        },
+        {
+          "landmark_anchor_id": 647,
+          "m": 0.01,
+          "b": 11.622654549119503,
+          "n_calibration_pairs": 16,
+          "rtt_to_target_ms": 50.728,
+          "distance_constraint_km": 3910.53454508805
+        },
+        {
+          "landmark_anchor_id": 847,
+          "m": 0.024505819129011733,
+          "b": 4.944293542750664,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 44.045,
+          "distance_constraint_km": 1595.5682301988077
+        },
+        {
+          "landmark_anchor_id": 869,
+          "m": 0.014838127258048684,
+          "b": 11.843742991793238,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 28.748,
+          "distance_constraint_km": 1139.244644167433
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 49.4165,
+          "distance_constraint_km": 2099.305451318323
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 33.5155,
+          "distance_constraint_km": 1051.971540709164
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 59.840999999999994,
+          "distance_constraint_km": 2422.14633227873
+        },
+        {
+          "landmark_anchor_id": 955,
+          "m": 0.017234711901970668,
+          "b": 0.0,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 49.464,
+          "distance_constraint_km": 2870.0218652534677
+        },
+        {
+          "landmark_anchor_id": 990,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 48.726,
+          "distance_constraint_km": 4872.599999999999
+        },
+        {
+          "landmark_anchor_id": 1006,
+          "m": 0.025388726255505322,
+          "b": 2.871562955913671,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 50.721,
+          "distance_constraint_km": 1884.6726126605347
+        }
+      ],
+      "error_km": 170.14685510391843
+    },
+    {
+      "anchor_id": 344,
+      "location": "Vanasthalipuram",
+      "true_lat": 17.317246,
+      "true_lon": 78.5724729,
+      "status": "ok",
+      "inflation_factor": 1.0,
+      "confidence_area_km2": 167875.24258248508,
+      "num_landmarks_used": 18,
+      "est_lat": 15.93642355469507,
+      "est_lon": 80.13387454289614,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 45.869,
+          "distance_constraint_km": 1536.125127544159
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 48.724,
+          "distance_constraint_km": 2548.2429921476655
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 21.883,
+          "distance_constraint_km": 616.1068963455057
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 53.311,
+          "distance_constraint_km": 1995.7542403213172
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 19.68,
+          "distance_constraint_km": 918.9538500250036
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 50.529,
+          "distance_constraint_km": 2007.6135839626163
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.030405430499440403,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 33.301,
+          "distance_constraint_km": 1095.2319849775813
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 39.348,
+          "distance_constraint_km": 1496.8302792088077
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 60.539,
+          "distance_constraint_km": 3402.8369364575337
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 14.96,
+          "distance_constraint_km": 1496.0
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 62.566,
+          "distance_constraint_km": 2210.454583084148
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 46.325,
+          "distance_constraint_km": 1628.2370385048553
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 43.933,
+          "distance_constraint_km": 4393.3
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 45.764,
+          "distance_constraint_km": 1632.381339956156
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 28.114,
+          "distance_constraint_km": 965.7492798532147
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 49.125,
+          "distance_constraint_km": 2086.5381087607434
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 56.849,
+          "distance_constraint_km": 2088.9960716802693
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 47.632,
+          "distance_constraint_km": 1885.3265652489945
+        }
+      ],
+      "error_km": 226.38207183605192
+    },
+    {
+      "anchor_id": 633,
+      "location": "Kolkata",
+      "true_lat": 22.6108745,
+      "true_lon": 88.4440225,
+      "status": "ok_inflated",
+      "inflation_factor": 1.1,
+      "confidence_area_km2": 4184.562265212648,
+      "num_landmarks_used": 27,
+      "est_lat": 13.953705037327238,
+      "est_lon": 79.38568281907264,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 106.413,
+          "distance_constraint_km": 3563.7071485612632
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.013433928290444522,
+          "b": 18.06061631152793,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 40.0285,
+          "distance_constraint_km": 1635.2539044069265
+        },
+        {
+          "landmark_anchor_id": 67,
+          "m": 0.024487949518571573,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 41.466,
+          "distance_constraint_km": 1693.3226674839532
+        },
+        {
+          "landmark_anchor_id": 74,
+          "m": 0.024428298809338517,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 66.355,
+          "distance_constraint_km": 2716.3168634008043
+        },
+        {
+          "landmark_anchor_id": 75,
+          "m": 0.01751047938462164,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 59.501,
+          "distance_constraint_km": 3398.022332401477
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.020000320960311752,
+          "b": 10.802669891139246,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 34.189,
+          "distance_constraint_km": 1169.297740534671
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 38.960499999999996,
+          "distance_constraint_km": 1277.634000538149
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 61.9105,
+          "distance_constraint_km": 2890.899000608383
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 50.528999999999996,
+          "distance_constraint_km": 2007.6135839626158
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.024853478108950246,
+          "b": 6.09254466778571,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 48.119,
+          "distance_constraint_km": 1690.9687709697141
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 52.3255,
+          "distance_constraint_km": 2251.7067254604967
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 99.345,
+          "distance_constraint_km": 7283.436936457533
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 54.6385,
+          "distance_constraint_km": 5463.85
+        },
+        {
+          "landmark_anchor_id": 141,
+          "m": 0.01,
+          "b": 8.241854197572533,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 53.494,
+          "distance_constraint_km": 4525.214580242747
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 95.613,
+          "distance_constraint_km": 3653.0336207501114
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 61.420500000000004,
+          "distance_constraint_km": 2165.5759696955265
+        },
+        {
+          "landmark_anchor_id": 344,
+          "m": 0.02208872537953746,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 43.933,
+          "distance_constraint_km": 1988.9332338161362
+        },
+        {
+          "landmark_anchor_id": 647,
+          "m": 0.01,
+          "b": 11.622654549119503,
+          "n_calibration_pairs": 16,
+          "rtt_to_target_ms": 45.25,
+          "distance_constraint_km": 3362.73454508805
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 61.367000000000004,
+          "distance_constraint_km": 2196.115036816269
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 55.269000000000005,
+          "distance_constraint_km": 1944.9151905775882
+        },
+        {
+          "landmark_anchor_id": 847,
+          "m": 0.024505819129011733,
+          "b": 4.944293542750664,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 45.606,
+          "distance_constraint_km": 1659.2673863780833
+        },
+        {
+          "landmark_anchor_id": 869,
+          "m": 0.014838127258048684,
+          "b": 11.843742991793238,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 65.986,
+          "distance_constraint_km": 3648.860537898288
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 48.7815,
+          "distance_constraint_km": 1730.447401158942
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 47.859,
+          "distance_constraint_km": 1895.3075700090692
+        },
+        {
+          "landmark_anchor_id": 955,
+          "m": 0.017234711901970668,
+          "b": 0.0,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 40.862,
+          "distance_constraint_km": 2370.9128549649686
+        },
+        {
+          "landmark_anchor_id": 990,
+          "m": 0.022303272320959217,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 5.285,
+          "distance_constraint_km": 236.96074387404977
+        },
+        {
+          "landmark_anchor_id": 1006,
+          "m": 0.025388726255505322,
+          "b": 2.871562955913671,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 71.733,
+          "distance_constraint_km": 2712.2840409984856
+        }
+      ],
+      "error_km": 1356.0475336290554
+    },
+    {
+      "anchor_id": 647,
+      "location": "Govindpur",
+      "true_lat": 20.4513513356511,
+      "true_lon": 85.7980916068847,
+      "status": "dominated_circle_inflated",
+      "inflation_factor": 1.5,
+      "confidence_area_km2": 4097936.435791879,
+      "num_landmarks_used": 17,
+      "est_lat": 22.5735314,
+      "est_lon": 88.4331189,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 37.652,
+          "distance_constraint_km": 1260.9427565957985
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 64.203,
+          "distance_constraint_km": 3938.2162298612993
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 51.435,
+          "distance_constraint_km": 2419.181227915527
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 45.96,
+          "distance_constraint_km": 1627.8993305518968
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 44.793,
+          "distance_constraint_km": 2091.6005998053856
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.024853478108950246,
+          "b": 6.09254466778571,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 68.223,
+          "distance_constraint_km": 2499.8696383601873
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 48.165,
+          "distance_constraint_km": 2009.6983683323788
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 107.919,
+          "distance_constraint_km": 8140.836936457534
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 20.88,
+          "distance_constraint_km": 2088.0
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 51.723,
+          "distance_constraint_km": 1737.1322087260507
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 50.728,
+          "distance_constraint_km": 1784.9660845140982
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 45.25,
+          "distance_constraint_km": 4525.0
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 52.438,
+          "distance_constraint_km": 1873.511807997199
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 84.121,
+          "distance_constraint_km": 2985.2722097718292
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 18.87,
+          "distance_constraint_km": 761.4062079732099
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 60.923,
+          "distance_constraint_km": 2270.059261479326
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 41.427,
+          "distance_constraint_km": 1612.4977787456357
+        }
+      ],
+      "error_km": 360.522223160989
+    },
+    {
+      "anchor_id": 732,
+      "location": "Pune",
+      "true_lat": 18.6094908,
+      "true_lon": 73.9174847,
+      "status": "insufficient_landmarks",
+      "inflation_factor": null,
+      "confidence_area_km2": null,
+      "num_landmarks_used": 0,
+      "est_lat": null,
+      "est_lon": null,
+      "bestline_details": [],
+      "error_km": null
+    },
+    {
+      "anchor_id": 816,
+      "location": "Jaipur",
+      "true_lat": 26.9124336,
+      "true_lon": 75.7872709,
+      "status": "ok",
+      "inflation_factor": 1.0,
+      "confidence_area_km2": 858983.1436365098,
+      "num_landmarks_used": 27,
+      "est_lat": 27.417590504422975,
+      "est_lon": 77.4257681072833,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 55.1655,
+          "distance_constraint_km": 1847.459302002165
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 60.3615,
+          "distance_constraint_km": 3593.2596956745347
+        },
+        {
+          "landmark_anchor_id": 67,
+          "m": 0.011319290108239255,
+          "b": 10.745805256883555,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 56.499,
+          "distance_constraint_km": 4042.055138229289
+        },
+        {
+          "landmark_anchor_id": 74,
+          "m": 0.024428298809338517,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 83.051,
+          "distance_constraint_km": 3399.7864791244097
+        },
+        {
+          "landmark_anchor_id": 75,
+          "m": 0.01751047938462164,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 53.657,
+          "distance_constraint_km": 3064.2793279048424
+        },
+        {
+          "landmark_anchor_id": 81,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 11,
+          "rtt_to_target_ms": 72.125,
+          "distance_constraint_km": 7212.5
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 45.0645,
+          "distance_constraint_km": 2030.493997634435
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 52.682,
+          "distance_constraint_km": 1964.2781502322182
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 44.186,
+          "distance_constraint_km": 2063.2568504677242
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 61.9105,
+          "distance_constraint_km": 2622.307546330207
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.030405430499440403,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 32.825,
+          "distance_constraint_km": 1079.5768867868564
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 47.0235,
+          "distance_constraint_km": 1943.2994884713653
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 71.93,
+          "distance_constraint_km": 4541.936936457534
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 32.230000000000004,
+          "distance_constraint_km": 3223.0000000000005
+        },
+        {
+          "landmark_anchor_id": 141,
+          "m": 0.01,
+          "b": 8.241854197572533,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 68.884,
+          "distance_constraint_km": 6064.214580242747
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 71.93950000000001,
+          "distance_constraint_km": 2619.6298368004286
+        },
+        {
+          "landmark_anchor_id": 344,
+          "m": 0.02208872537953746,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 45.764,
+          "distance_constraint_km": 2071.826201542386
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 61.367000000000004,
+          "distance_constraint_km": 6136.700000000001
+        },
+        {
+          "landmark_anchor_id": 647,
+          "m": 0.01,
+          "b": 11.622654549119503,
+          "n_calibration_pairs": 16,
+          "rtt_to_target_ms": 52.438,
+          "distance_constraint_km": 4081.53454508805
+        },
+        {
+          "landmark_anchor_id": 847,
+          "m": 0.024505819129011733,
+          "b": 4.944293542750664,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 43.272,
+          "distance_constraint_km": 1564.0247018665973
+        },
+        {
+          "landmark_anchor_id": 869,
+          "m": 0.014838127258048684,
+          "b": 11.843742991793238,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 29.066,
+          "distance_constraint_km": 1160.675920127646
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 49.4405,
+          "distance_constraint_km": 2100.356621889101
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 33.512,
+          "distance_constraint_km": 1051.815988140608
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 59.539500000000004,
+          "distance_constraint_km": 2408.889623313257
+        },
+        {
+          "landmark_anchor_id": 955,
+          "m": 0.017234711901970668,
+          "b": 0.0,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 47.032,
+          "distance_constraint_km": 2728.9112964297487
+        },
+        {
+          "landmark_anchor_id": 990,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 48.845,
+          "distance_constraint_km": 4884.5
+        },
+        {
+          "landmark_anchor_id": 1006,
+          "m": 0.025388726255505322,
+          "b": 2.871562955913671,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 50.731,
+          "distance_constraint_km": 1885.0664882689196
+        }
+      ],
+      "error_km": 171.55071524917327
+    },
+    {
+      "anchor_id": 846,
+      "location": "Bengaluru",
+      "true_lat": 13.0169513,
+      "true_lon": 77.5670914,
+      "status": "ok",
+      "inflation_factor": 1.0,
+      "confidence_area_km2": 1146536.3329900205,
+      "num_landmarks_used": 27,
+      "est_lat": 20.247420288358313,
+      "est_lon": 77.84588855813536,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 63.988,
+          "distance_constraint_km": 2142.9195025244862
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 46.352999999999994,
+          "distance_constraint_km": 2335.333466556928
+        },
+        {
+          "landmark_anchor_id": 67,
+          "m": 0.011319290108239255,
+          "b": 10.745805256883555,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 56.407,
+          "distance_constraint_km": 4033.9274200490613
+        },
+        {
+          "landmark_anchor_id": 74,
+          "m": 0.024428298809338517,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 71.407,
+          "distance_constraint_km": 2923.126188906054
+        },
+        {
+          "landmark_anchor_id": 75,
+          "m": 0.01751047938462164,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 54.796,
+          "distance_constraint_km": 3129.326090759337
+        },
+        {
+          "landmark_anchor_id": 81,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 11,
+          "rtt_to_target_ms": 62.065,
+          "distance_constraint_km": 6206.5
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 49.0245,
+          "distance_constraint_km": 2272.1079105004774
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 57.673500000000004,
+          "distance_constraint_km": 2214.0601910585087
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 43.673,
+          "distance_constraint_km": 2039.3024132185967
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 78.9375,
+          "distance_constraint_km": 3541.9046202864497
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.02581273746650599,
+          "b": 5.599725907961979,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 33.366,
+          "distance_constraint_km": 1075.6811100747022
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 31.451499999999996,
+          "distance_constraint_km": 1037.5059210638287
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 61.656,
+          "distance_constraint_km": 3514.5369364575336
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 33.054,
+          "distance_constraint_km": 3305.4
+        },
+        {
+          "landmark_anchor_id": 141,
+          "m": 0.01,
+          "b": 8.241854197572533,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 87.543,
+          "distance_constraint_km": 7930.114580242747
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 79.48849999999999,
+          "distance_constraint_km": 2949.161387480984
+        },
+        {
+          "landmark_anchor_id": 344,
+          "m": 0.02208872537953746,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 28.114,
+          "distance_constraint_km": 1272.7760211118489
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 55.269000000000005,
+          "distance_constraint_km": 5526.900000000001
+        },
+        {
+          "landmark_anchor_id": 647,
+          "m": 0.01,
+          "b": 11.622654549119503,
+          "n_calibration_pairs": 16,
+          "rtt_to_target_ms": 84.121,
+          "distance_constraint_km": 7249.834545088049
+        },
+        {
+          "landmark_anchor_id": 847,
+          "m": 0.024505819129011733,
+          "b": 4.944293542750664,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 37.793,
+          "distance_constraint_km": 1340.4451524071153
+        },
+        {
+          "landmark_anchor_id": 869,
+          "m": 0.014838127258048684,
+          "b": 11.843742991793238,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 50.767,
+          "distance_constraint_km": 2623.1920195382822
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 56.201499999999996,
+          "distance_constraint_km": 2396.4801314321357
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 56.164,
+          "distance_constraint_km": 2058.552211834331
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 59.016999999999996,
+          "distance_constraint_km": 2385.9157246914992
+        },
+        {
+          "landmark_anchor_id": 955,
+          "m": 0.017234711901970668,
+          "b": 0.0,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 50.244,
+          "distance_constraint_km": 2915.279366767654
+        },
+        {
+          "landmark_anchor_id": 990,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 50.855,
+          "distance_constraint_km": 5085.5
+        },
+        {
+          "landmark_anchor_id": 1006,
+          "m": 0.025388726255505322,
+          "b": 2.871562955913671,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 58.141,
+          "distance_constraint_km": 2176.928314081989
+        }
+      ],
+      "error_km": 804.5401800611878
+    },
+    {
+      "anchor_id": 847,
+      "location": "Pimpri-Chinchwad",
+      "true_lat": 18.5830226583125,
+      "true_lon": 73.736763026123,
+      "status": "ok",
+      "inflation_factor": 1.0,
+      "confidence_area_km2": 321164.45596321486,
+      "num_landmarks_used": 18,
+      "est_lat": 21.85110616073721,
+      "est_lon": 77.26340698114399,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 51.442,
+          "distance_constraint_km": 1722.7615341761675
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 37.875,
+          "distance_constraint_km": 1574.0315020026176
+        },
+        {
+          "landmark_anchor_id": 81,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 11,
+          "rtt_to_target_ms": 42.77,
+          "distance_constraint_km": 4277.0
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 33.204,
+          "distance_constraint_km": 1306.8420245163302
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 46.826,
+          "distance_constraint_km": 1671.2352510879216
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 39.367,
+          "distance_constraint_km": 1838.2345637161745
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 61.909,
+          "distance_constraint_km": 2622.2265340784343
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.030405430499440403,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 18.861,
+          "distance_constraint_km": 620.3168213766
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 36.806,
+          "distance_constraint_km": 1348.9669830137168
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 20.776,
+          "distance_constraint_km": 2077.6
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.025091183691601463,
+          "b": 9.99995487926368,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 63.24,
+          "distance_constraint_km": 2121.8626341074882
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 44.045,
+          "distance_constraint_km": 1547.078232031752
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 45.606,
+          "distance_constraint_km": 4560.6
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 43.272,
+          "distance_constraint_km": 1542.3458100852718
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 37.793,
+          "distance_constraint_km": 1314.758554384653
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 52.927,
+          "distance_constraint_km": 2253.0610466815565
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 52.597,
+          "distance_constraint_km": 1900.0219226803706
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 59.548,
+          "distance_constraint_km": 2409.2633613769603
+        }
+      ],
+      "error_km": 517.1192277698235
+    },
+    {
+      "anchor_id": 869,
+      "location": "Greater Noida",
+      "true_lat": 28.4743879,
+      "true_lon": 77.5039903999999,
+      "status": "ok",
+      "inflation_factor": 1.0,
+      "confidence_area_km2": 471743.862930798,
+      "num_landmarks_used": 18,
+      "est_lat": 24.76101690338734,
+      "est_lon": 80.25108195875994,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 39.554,
+          "distance_constraint_km": 1324.6395887174708
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 77.029,
+          "distance_constraint_km": 5089.957088244596
+        },
+        {
+          "landmark_anchor_id": 81,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 11,
+          "rtt_to_target_ms": 51.32,
+          "distance_constraint_km": 5132.0
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 67.461,
+          "distance_constraint_km": 3396.9854116506763
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 84.655,
+          "distance_constraint_km": 3564.254348036283
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 51.387,
+          "distance_constraint_km": 2399.506173335105
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 49.882,
+          "distance_constraint_km": 1972.670299364643
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.030405430499440403,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 50.314,
+          "distance_constraint_km": 1654.770189849014
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 59.228,
+          "distance_constraint_km": 2653.211997681825
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 79.557,
+          "distance_constraint_km": 5304.636936457534
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 21.372500000000002,
+          "distance_constraint_km": 2137.25
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 57.729,
+          "distance_constraint_km": 1999.3081914240802
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 28.748,
+          "distance_constraint_km": 1002.5667133391815
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 65.986,
+          "distance_constraint_km": 6598.6
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 29.066,
+          "distance_constraint_km": 1029.0854820973998
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 50.767,
+          "distance_constraint_km": 1782.5802640417337
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 30.792,
+          "distance_constraint_km": 1283.5751890073852
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 45.211,
+          "distance_constraint_km": 1778.8771708695213
+        }
+      ],
+      "error_km": 494.9973267802132
+    },
+    {
+      "anchor_id": 907,
+      "location": "Kolkata",
+      "true_lat": 22.5735314,
+      "true_lon": 88.4331189,
+      "status": "fallback_centroid",
+      "inflation_factor": null,
+      "confidence_area_km2": null,
+      "num_landmarks_used": 28,
+      "est_lat": 22.79855649720795,
+      "est_lon": 87.4832982789677,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.031650379304714184,
+          "b": 0.511440827560655,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 11.2465,
+          "distance_constraint_km": 339.17631978711876
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 41.754,
+          "distance_constraint_km": 1922.355436952626
+        },
+        {
+          "landmark_anchor_id": 67,
+          "m": 0.024487949518571573,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 14.441,
+          "distance_constraint_km": 589.7186283011567
+        },
+        {
+          "landmark_anchor_id": 74,
+          "m": 0.024428298809338517,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 68.802,
+          "distance_constraint_km": 2816.487571934325
+        },
+        {
+          "landmark_anchor_id": 75,
+          "m": 0.01751047938462164,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 43.436,
+          "distance_constraint_km": 2480.5717219910684
+        },
+        {
+          "landmark_anchor_id": 81,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 11,
+          "rtt_to_target_ms": 42.134,
+          "distance_constraint_km": 4213.4
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 40.3455,
+          "distance_constraint_km": 1742.5707514690678
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 37.413,
+          "distance_constraint_km": 1200.1948122823771
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 33.491,
+          "distance_constraint_km": 1563.8558633733433
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 25.011499999999998,
+          "distance_constraint_km": 629.4601608887675
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.024853478108950246,
+          "b": 6.09254466778571,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 49.438,
+          "distance_constraint_km": 1744.0398137516497
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.023011081113817885,
+          "b": 9.976565730493597,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 31.771,
+          "distance_constraint_km": 947.1277842925468
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 92.8435,
+          "distance_constraint_km": 6633.2869364575345
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 48.739000000000004,
+          "distance_constraint_km": 4873.900000000001
+        },
+        {
+          "landmark_anchor_id": 141,
+          "m": 0.01,
+          "b": 8.241854197572533,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 25.392,
+          "distance_constraint_km": 1715.0145802427467
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022608151371596753,
+          "b": 12.600538382045634,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 27.366999999999997,
+          "distance_constraint_km": 653.1476800224311
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 49.4165,
+          "distance_constraint_km": 1738.281972808188
+        },
+        {
+          "landmark_anchor_id": 344,
+          "m": 0.02208872537953746,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 49.125,
+          "distance_constraint_km": 2223.9852755609154
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 1.584,
+          "distance_constraint_km": 158.4
+        },
+        {
+          "landmark_anchor_id": 647,
+          "m": 0.01,
+          "b": 11.622654549119503,
+          "n_calibration_pairs": 16,
+          "rtt_to_target_ms": 18.87,
+          "distance_constraint_km": 724.7345450880498
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 49.4405,
+          "distance_constraint_km": 1765.2126503776265
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 56.201499999999996,
+          "distance_constraint_km": 1978.5396505941771
+        },
+        {
+          "landmark_anchor_id": 847,
+          "m": 0.024505819129011733,
+          "b": 4.944293542750664,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 52.927,
+          "distance_constraint_km": 1958.012756261797
+        },
+        {
+          "landmark_anchor_id": 869,
+          "m": 0.02570501807103063,
+          "b": 6.585129636004847,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 30.792,
+          "distance_constraint_km": 941.7176948525909
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 49.1475,
+          "distance_constraint_km": 1746.7137554707865
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.017553900285211144,
+          "b": 14.85971686003916,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 16.621,
+          "distance_constraint_km": 100.33571521678796
+        },
+        {
+          "landmark_anchor_id": 955,
+          "m": 0.017234711901970668,
+          "b": 0.0,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 57.507,
+          "distance_constraint_km": 3336.6963327901335
+        },
+        {
+          "landmark_anchor_id": 1006,
+          "m": 0.025388726255505322,
+          "b": 2.871562955913671,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 3.768,
+          "distance_constraint_km": 35.308468611809324
+        }
+      ],
+      "error_km": 100.60513563689004
+    },
+    {
+      "anchor_id": 937,
+      "location": "Chandigarh",
+      "true_lat": 30.7333148,
+      "true_lon": 76.7794179,
+      "status": "dominated_circle",
+      "inflation_factor": 1.0,
+      "confidence_area_km2": 74172.53363840781,
+      "num_landmarks_used": 29,
+      "est_lat": 28.474387900000004,
+      "est_lon": 77.5039903999999,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 65.358,
+          "distance_constraint_km": 2188.799975714124
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 59.025000000000006,
+          "distance_constraint_km": 3473.2455324725024
+        },
+        {
+          "landmark_anchor_id": 67,
+          "m": 0.011319290108239255,
+          "b": 10.745805256883555,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 93.179,
+          "distance_constraint_km": 7282.541038780668
+        },
+        {
+          "landmark_anchor_id": 74,
+          "m": 0.01,
+          "b": 21.558017465797956,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 96.447,
+          "distance_constraint_km": 7488.898253420204
+        },
+        {
+          "landmark_anchor_id": 75,
+          "m": 0.01,
+          "b": 10.534971121755085,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 78.472,
+          "distance_constraint_km": 6793.702887824492
+        },
+        {
+          "landmark_anchor_id": 81,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 11,
+          "rtt_to_target_ms": 87.732,
+          "distance_constraint_km": 8773.199999999999
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 70.0455,
+          "distance_constraint_km": 3554.6750979643857
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 78.361,
+          "distance_constraint_km": 3249.2932812305785
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 64.28,
+          "distance_constraint_km": 3001.5423516060587
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 55.5645,
+          "distance_constraint_km": 2279.571713163689
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.024853478108950246,
+          "b": 6.09254466778571,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 42.629,
+          "distance_constraint_km": 1470.074134978185
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 70.84700000000001,
+          "distance_constraint_km": 3329.067087568042
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 76.7955,
+          "distance_constraint_km": 5028.486936457534
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 46.2975,
+          "distance_constraint_km": 4629.75
+        },
+        {
+          "landmark_anchor_id": 141,
+          "m": 0.01,
+          "b": 8.241854197572533,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 70.829,
+          "distance_constraint_km": 6258.714580242746
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 76.756,
+          "distance_constraint_km": 2829.881355392679
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 33.5155,
+          "distance_constraint_km": 1172.2704895937954
+        },
+        {
+          "landmark_anchor_id": 344,
+          "m": 0.02208872537953746,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 56.849,
+          "distance_constraint_km": 2573.665932424681
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 48.7815,
+          "distance_constraint_km": 4878.15
+        },
+        {
+          "landmark_anchor_id": 647,
+          "m": 0.01,
+          "b": 11.622654549119503,
+          "n_calibration_pairs": 16,
+          "rtt_to_target_ms": 60.923,
+          "distance_constraint_km": 4930.0345450880495
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 33.512,
+          "distance_constraint_km": 1189.7186947001085
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.01,
+          "b": 21.615222134637285,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 56.164,
+          "distance_constraint_km": 3454.8777865362717
+        },
+        {
+          "landmark_anchor_id": 847,
+          "m": 0.024505819129011733,
+          "b": 4.944293542750664,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 52.597,
+          "distance_constraint_km": 1944.5465669349803
+        },
+        {
+          "landmark_anchor_id": 869,
+          "m": 0.013423327771012244,
+          "b": 13.650438933216982,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 15.713,
+          "distance_constraint_km": 153.65497304156796
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 49.1475,
+          "distance_constraint_km": 2087.523581170848
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 48.131,
+          "distance_constraint_km": 1907.2671880475725
+        },
+        {
+          "landmark_anchor_id": 955,
+          "m": 0.017234711901970668,
+          "b": 0.0,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 57.558,
+          "distance_constraint_km": 3339.6554771199076
+        },
+        {
+          "landmark_anchor_id": 990,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 55.176,
+          "distance_constraint_km": 5517.6
+        },
+        {
+          "landmark_anchor_id": 1006,
+          "m": 0.025388726255505322,
+          "b": 2.871562955913671,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 53.919,
+          "distance_constraint_km": 2010.6340322219644
+        }
+      ],
+      "error_km": 260.7645116473807
+    },
+    {
+      "anchor_id": 942,
+      "location": "Guwahati",
+      "true_lat": 26.2027435,
+      "true_lon": 91.7003706,
+      "status": "dominated_circle_inflated",
+      "inflation_factor": 1.5,
+      "confidence_area_km2": 3106218.8633268885,
+      "num_landmarks_used": 28,
+      "est_lat": 22.5735314,
+      "est_lon": 88.4331189,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 56.944,
+          "distance_constraint_km": 1907.0201936574722
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 63.096000000000004,
+          "distance_constraint_km": 3838.8105593303226
+        },
+        {
+          "landmark_anchor_id": 67,
+          "m": 0.024487949518571573,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 30.018,
+          "distance_constraint_km": 1225.8274208395626
+        },
+        {
+          "landmark_anchor_id": 74,
+          "m": 0.01,
+          "b": 21.558017465797956,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 76.416,
+          "distance_constraint_km": 5485.798253420204
+        },
+        {
+          "landmark_anchor_id": 75,
+          "m": 0.01,
+          "b": 10.534971121755085,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 54.481,
+          "distance_constraint_km": 4394.6028878244915
+        },
+        {
+          "landmark_anchor_id": 81,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 11,
+          "rtt_to_target_ms": 27.672,
+          "distance_constraint_km": 2767.2
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 48.496,
+          "distance_constraint_km": 2239.8622153111583
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 54.4535,
+          "distance_constraint_km": 2542.695806521165
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 39.64,
+          "distance_constraint_km": 1419.5186442604065
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.024853478108950246,
+          "b": 6.09254466778571,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 66.699,
+          "distance_constraint_km": 2438.55025306855
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 45.5715,
+          "distance_constraint_km": 1858.8394152710223
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 103.36699999999999,
+          "distance_constraint_km": 7685.636936457533
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 47.473,
+          "distance_constraint_km": 4747.3
+        },
+        {
+          "landmark_anchor_id": 141,
+          "m": 0.01,
+          "b": 8.241854197572533,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 69.271,
+          "distance_constraint_km": 6102.9145802427465
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 71.565,
+          "distance_constraint_km": 2603.2820336834766
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 59.840999999999994,
+          "distance_constraint_km": 2109.3521386322514
+        },
+        {
+          "landmark_anchor_id": 344,
+          "m": 0.02208872537953746,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 47.632,
+          "distance_constraint_km": 2156.394231969822
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 47.859,
+          "distance_constraint_km": 4785.9
+        },
+        {
+          "landmark_anchor_id": 647,
+          "m": 0.01,
+          "b": 11.622654549119503,
+          "n_calibration_pairs": 16,
+          "rtt_to_target_ms": 41.427,
+          "distance_constraint_km": 2980.4345450880496
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 59.539500000000004,
+          "distance_constraint_km": 2130.087777250041
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.01,
+          "b": 21.615222134637285,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 59.016999999999996,
+          "distance_constraint_km": 3740.177786536271
+        },
+        {
+          "landmark_anchor_id": 847,
+          "m": 0.024505819129011733,
+          "b": 4.944293542750664,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 59.548,
+          "distance_constraint_km": 2228.1934821189298
+        },
+        {
+          "landmark_anchor_id": 869,
+          "m": 0.014838127258048684,
+          "b": 11.843742991793238,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 45.211,
+          "distance_constraint_km": 2248.7512357805986
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 16.621,
+          "distance_constraint_km": 662.9027657365162
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 48.131,
+          "distance_constraint_km": 1701.5368452030543
+        },
+        {
+          "landmark_anchor_id": 955,
+          "m": 0.017234711901970668,
+          "b": 0.0,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 61.505,
+          "distance_constraint_km": 3568.6700392692574
+        },
+        {
+          "landmark_anchor_id": 990,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 17,
+          "rtt_to_target_ms": 48.015,
+          "distance_constraint_km": 4801.5
+        },
+        {
+          "landmark_anchor_id": 1006,
+          "m": 0.025388726255505322,
+          "b": 2.871562955913671,
+          "n_calibration_pairs": 18,
+          "rtt_to_target_ms": 48.504,
+          "distance_constraint_km": 1797.3503902816446
+        }
+      ],
+      "error_km": 521.7982013077112
+    },
+    {
+      "anchor_id": 955,
+      "location": "Bengaluru",
+      "true_lat": 13.0213680355557,
+      "true_lon": 77.7594387089844,
+      "status": "ok",
+      "inflation_factor": 1.0,
+      "confidence_area_km2": 28869.055275434628,
+      "num_landmarks_used": 19,
+      "est_lat": 13.804062260311994,
+      "est_lon": 80.2100132569498,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 52.843,
+          "distance_constraint_km": 1769.6801786569579
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 80.678,
+          "distance_constraint_km": 5417.627631846705
+        },
+        {
+          "landmark_anchor_id": 81,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 11,
+          "rtt_to_target_ms": 62.684,
+          "distance_constraint_km": 6268.4
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01588195997548789,
+          "b": 12.47930672783734,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 16.245,
+          "distance_constraint_km": 237.10507254612193
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 54.811,
+          "distance_constraint_km": 2070.8164583398357
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 48.091,
+          "distance_constraint_km": 2245.6000813796977
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.0206018405030099,
+          "b": 12.344791818704692,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 51.023,
+          "distance_constraint_km": 1877.415184126121
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.024853478108950246,
+          "b": 6.09254466778571,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 35.146,
+          "distance_constraint_km": 1168.9895154655053
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 71.922,
+          "distance_constraint_km": 3391.5977891454304
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 70.62,
+          "distance_constraint_km": 4410.936936457534
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 19.7155,
+          "distance_constraint_km": 1971.5499999999997
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 78.229,
+          "distance_constraint_km": 2894.181259241197
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 49.464,
+          "distance_constraint_km": 1739.9727812763776
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 40.862,
+          "distance_constraint_km": 4086.2000000000003
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 47.032,
+          "distance_constraint_km": 1678.1939610943102
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 50.244,
+          "distance_constraint_km": 1763.7217197107136
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 57.507,
+          "distance_constraint_km": 2453.659430605103
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 57.558,
+          "distance_constraint_km": 2120.5065777105915
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 61.505,
+          "distance_constraint_km": 2495.3110543966336
+        }
+      ],
+      "error_km": 278.9788306722092
+    },
+    {
+      "anchor_id": 990,
+      "location": "Chennai",
+      "true_lat": 13.0569467,
+      "true_lon": 80.242469,
+      "status": "dominated_circle",
+      "inflation_factor": 1.0,
+      "confidence_area_km2": 95150.68953428368,
+      "num_landmarks_used": 18,
+      "est_lat": 22.610874500000005,
+      "est_lon": 88.44402250000002,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 73.887,
+          "distance_constraint_km": 2474.431038366986
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 54.313,
+          "distance_constraint_km": 3050.1204019016227
+        },
+        {
+          "landmark_anchor_id": 81,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 11,
+          "rtt_to_target_ms": 39.623,
+          "distance_constraint_km": 3962.2999999999997
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 55.715,
+          "distance_constraint_km": 2680.319497376805
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.02264142872535154,
+          "b": 11.863731858766151,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 39.417,
+          "distance_constraint_km": 1216.9403475136062
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 51.191,
+          "distance_constraint_km": 2390.3539906824167
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01851571789669505,
+          "b": 13.3565932337753,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 50.482,
+          "distance_constraint_km": 2005.075200073737
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.024853478108950246,
+          "b": 6.09254466778571,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 48.976,
+          "distance_constraint_km": 1725.45086624198
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 51.621,
+          "distance_constraint_km": 2210.7273028918735
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 88.814,
+          "distance_constraint_km": 6230.336936457533
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 26.2935,
+          "distance_constraint_km": 2629.35
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 61.749,
+          "distance_constraint_km": 2174.7906174057784
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 48.726,
+          "distance_constraint_km": 1713.7029570758732
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.021804941795301278,
+          "b": 1.490225572026226,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 5.285,
+          "distance_constraint_km": 174.03277035077917
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 48.845,
+          "distance_constraint_km": 1743.697338163296
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 50.855,
+          "distance_constraint_km": 1785.753403432039
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 55.176,
+          "distance_constraint_km": 2014.641943910554
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 48.015,
+          "distance_constraint_km": 1902.1667627076226
+        }
+      ],
+      "error_km": 1371.0798153508103
+    },
+    {
+      "anchor_id": 1006,
+      "location": "Kolkata",
+      "true_lat": 22.5727783,
+      "true_lon": 88.4374832,
+      "status": "dominated_circle_inflated",
+      "inflation_factor": 3.0,
+      "confidence_area_km2": 282500.94579553604,
+      "num_landmarks_used": 19,
+      "est_lat": 22.5735314,
+      "est_lon": 88.4331189,
+      "bestline_details": [
+        {
+          "landmark_anchor_id": 55,
+          "m": 0.0298601976997355,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 12.441,
+          "distance_constraint_km": 416.64158171699586
+        },
+        {
+          "landmark_anchor_id": 57,
+          "m": 0.011136185632941687,
+          "b": 20.346293001600827,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 56.33,
+          "distance_constraint_km": 3231.241664287332
+        },
+        {
+          "landmark_anchor_id": 81,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 11,
+          "rtt_to_target_ms": 42.181,
+          "distance_constraint_km": 4218.099999999999
+        },
+        {
+          "landmark_anchor_id": 83,
+          "m": 0.01638978464868262,
+          "b": 11.785140648328937,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 48.417,
+          "distance_constraint_km": 2235.0421397767095
+        },
+        {
+          "landmark_anchor_id": 84,
+          "m": 0.019983422280832868,
+          "b": 13.429000246896319,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 39.292,
+          "distance_constraint_km": 1294.2227507202417
+        },
+        {
+          "landmark_anchor_id": 101,
+          "m": 0.021415656509262714,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 37.003,
+          "distance_constraint_km": 1727.8480341704883
+        },
+        {
+          "landmark_anchor_id": 104,
+          "m": 0.01679226236655157,
+          "b": 16.86260782116923,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 22.337,
+          "distance_constraint_km": 326.0068273906431
+        },
+        {
+          "landmark_anchor_id": 107,
+          "m": 0.024853478108950246,
+          "b": 6.09254466778571,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 49.589,
+          "distance_constraint_km": 1750.1154221368447
+        },
+        {
+          "landmark_anchor_id": 108,
+          "m": 0.017191555074263204,
+          "b": 13.61515981815701,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 44.93,
+          "distance_constraint_km": 1821.524582655306
+        },
+        {
+          "landmark_anchor_id": 113,
+          "m": 0.01,
+          "b": 26.51063063542466,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 107.727,
+          "distance_constraint_km": 8121.636936457534
+        },
+        {
+          "landmark_anchor_id": 121,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 31.7205,
+          "distance_constraint_km": 3172.05
+        },
+        {
+          "landmark_anchor_id": 144,
+          "m": 0.022908276868814588,
+          "b": 11.928294404768216,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 28.778,
+          "distance_constraint_km": 735.5291579424536
+        },
+        {
+          "landmark_anchor_id": 308,
+          "m": 0.028093069613531238,
+          "b": 0.5828235299531569,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 50.721,
+          "distance_constraint_km": 1784.7169127398383
+        },
+        {
+          "landmark_anchor_id": 633,
+          "m": 0.01,
+          "b": 0.0,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 71.733,
+          "distance_constraint_km": 7173.3
+        },
+        {
+          "landmark_anchor_id": 816,
+          "m": 0.027677962284152376,
+          "b": 0.5830108393394037,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 50.731,
+          "distance_constraint_km": 1811.8381926321913
+        },
+        {
+          "landmark_anchor_id": 846,
+          "m": 0.027732787367884475,
+          "b": 1.3310805711432394,
+          "n_calibration_pairs": 26,
+          "rtt_to_target_ms": 58.141,
+          "distance_constraint_km": 2048.4749215884663
+        },
+        {
+          "landmark_anchor_id": 907,
+          "m": 0.022831689420516766,
+          "b": 1.485809936702276,
+          "n_calibration_pairs": 27,
+          "rtt_to_target_ms": 3.768,
+          "distance_constraint_km": 99.95712631089519
+        },
+        {
+          "landmark_anchor_id": 937,
+          "m": 0.022500432056462256,
+          "b": 9.84568582294154,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 53.919,
+          "distance_constraint_km": 1958.776350003481
+        },
+        {
+          "landmark_anchor_id": 942,
+          "m": 0.02274320125645395,
+          "b": 4.753638492403056,
+          "n_calibration_pairs": 28,
+          "rtt_to_target_ms": 48.504,
+          "distance_constraint_km": 1923.6676936665497
+        }
+      ],
+      "error_km": 0.4558682394837779
+    }
+  ]
+}
