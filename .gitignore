@@ -1,0 +1,21 @@
+# Credentials
+.env
+
+# Generated Output Directories
+output/
+
+# Local CSV, JSON, and text output logs
+*.csv
+*.json
+*.txt
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
